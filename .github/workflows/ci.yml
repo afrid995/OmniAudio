@@ -52,7 +52,8 @@ jobs:
         shell: powershell
         run: |
           $version = ([xml](Get-Content app\OmniAudio.Desktop.csproj)).Project.PropertyGroup.Version.Trim()
-          dotnet publish app\OmniAudio.Desktop.csproj -c Release -r win-x64 --self-contained true -o dist\OmniAudio -p:NuGetAudit=false --configfile NuGet.Config
+          dotnet publish app\OmniAudio.Desktop.csproj -c Release -r win-x64 --self-contained true -o dist\OmniAudio -p:NuGetAudit=false --source https://api.nuget.org/v3/index.json
+          if ($LASTEXITCODE -ne 0) { throw 'Self-contained publish failed' }
           $compiler = 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
           $refs = @('/r:System.Windows.Forms.dll','/r:System.Drawing.dll','/r:System.IO.Compression.dll','/r:System.IO.Compression.FileSystem.dll')
           & $compiler /nologo /target:winexe /platform:x64 /warnaserror+ /define:UNINSTALL /win32icon:assets\OmniAudio.ico /out:dist\OmniAudio\Uninstall.exe @refs installer\Setup.cs
