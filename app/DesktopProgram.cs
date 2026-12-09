@@ -90,10 +90,32 @@ namespace OmniAudio
 
                 // UI state-management & preferences tests
                 string prefPath = Path.Combine(folder, "settings.json");
-                PreferencesStore.Save(prefPath, new AppPreferences { Theme = ThemePreference.Dark, MinimizeToTrayOnClose = true });
+                AppPreferences customPrefs = new AppPreferences { Theme = ThemePreference.Dark, MinimizeToTrayOnClose = true, GlobalHotkeysEnabled = false, MiniPlayerAlwaysOnTop = true, MiniPlayerLeft = 120, MiniPlayerTop = 80 };
+                PreferencesStore.Save(prefPath, customPrefs);
                 AppPreferences prefs = PreferencesStore.Read(prefPath);
-                if (prefs.Theme != ThemePreference.Dark || !prefs.MinimizeToTrayOnClose) throw new Exception("Preferences roundtrip failed");
+                if (prefs.Theme != ThemePreference.Dark || !prefs.MinimizeToTrayOnClose || prefs.GlobalHotkeysEnabled || !prefs.MiniPlayerAlwaysOnTop || prefs.MiniPlayerLeft != 120 || prefs.Hotkeys.Count != 7)
+                    throw new Exception("Preferences roundtrip failed");
                 File.Delete(prefPath);
+
+                uint mod, vk; string norm;
+                if (!GlobalHotkeyManager.TryParseGesture("Ctrl+Alt+R", out mod, out vk, out norm) || norm != "Ctrl+Alt+R")
+                    throw new Exception("Hotkey parse failed");
+                if (!GlobalHotkeyManager.TryParseGesture("ctrl+alt+up", out mod, out vk, out norm) || norm != "Ctrl+Alt+Up")
+                    throw new Exception("Hotkey arrow parse failed");
+                if (GlobalHotkeyManager.TryParseGesture("R", out mod, out vk, out norm))
+                    throw new Exception("Hotkey without modifier accepted");
+                using (var testSource = new System.Windows.Interop.HwndSource(new System.Windows.Interop.HwndSourceParameters("OmniAudioHotkeyTest") { Width = 1, Height = 1 }))
+                using (GlobalHotkeyManager hkMgr = new GlobalHotkeyManager())
+                {
+                    hkMgr.Attach(testSource.Handle, delegate { });
+                    List<string> dupConflicts = hkMgr.Apply(true, new List<HotkeySetting>
+                    {
+                        new HotkeySetting { Action = "ToggleRouting", Gesture = "InvalidKey" },
+                        new HotkeySetting { Action = "ToggleMute", Gesture = "Ctrl+Alt+F9" },
+                        new HotkeySetting { Action = "MasterUp", Gesture = "Ctrl+Alt+F9" }
+                    });
+                    if (dupConflicts.Count < 2) throw new Exception("Invalid/duplicate hotkey gestures not reported");
+                }
 
                 MainViewModel vm = new MainViewModel();
                 EndpointSnapshot snap = new EndpointSnapshot(1, DateTime.UtcNow, false,
@@ -123,7 +145,57 @@ namespace OmniAudio
                 vm.RefreshProfileDisplay(new List<Profile> { missingOutProfile }, snap);
                 if (!vm.SavedProfiles[0].HasUnavailable) throw new Exception("Unavailable saved device not flagged");
 
-                File.WriteAllText(Path.Combine(AppContext.BaseDirectory, "desktop-tests.txt"), "PASS: core regressions; profile roundtrip; preferences roundtrip; UI ViewModel state/clamping/direct-source/unavailable-profile checks. UTC=" + DateTime.UtcNow.ToString("O"));
+                // Mini-player state sync, position clamping, and repeated control stress
+                double savedLeft = 0, savedTop = 0; bool savedPin = false;
+                for (int i = 0; i < 10; i++)
+                {
+                    MiniPlayerWindow mp = new MiniPlayerWindow(vm, i % 2 == 0 ? ThemePreference.Dark : ThemePreference.Light, i % 2 == 0, -5000, 99999,
+                        delegate { }, delegate { }, delegate { },
+                        delegate(double l, double t, bool p) { savedLeft = l; savedTop = t; savedPin = p; });
+                    if (mp.Left < SystemParameters.VirtualScreenLeft || mp.Top > SystemParameters.VirtualScreenTop + SystemParameters.VirtualScreenHeight)
+                        throw new Exception("Mini-player position clamping failed");
+                    vm.MasterVolume = 20 + i;
+                    vm.MasterMuted = i % 2 == 1;
+                    vm.StatusLevel = i % 2 == 0 ? "Good" : "Idle";
+                    vm.ForwardableOutputs[0].Volume = 30 + i;
+                    vm.ForwardableOutputs[0].Delay = i * 50;
+                    vm.ForwardableOutputs[0].EqLow = (i % 5) - 2;
+                    mp.SetAlwaysOnTop(true);
+                    if (!mp.Topmost) throw new Exception("Mini-player SetAlwaysOnTop(true) failed");
+                    mp.SetAlwaysOnTop(false);
+                    if (mp.Topmost) throw new Exception("Mini-player SetAlwaysOnTop(false) failed");
+                    mp.ApplyTheme(ThemePreference.Light);
+                    if (((System.Windows.Media.SolidColorBrush)mp.Resources["BgCanvas"]).Color.ToString() != "#FFF4F5F7")
+                        throw new Exception("Mini-player light theme failed");
+                    mp.ApplyTheme(ThemePreference.Dark);
+                    if (((System.Windows.Media.SolidColorBrush)mp.Resources["BgCanvas"]).Color.ToString() != "#FF141619")
+                        throw new Exception("Mini-player dark theme failed");
+                    mp.Close();
+                }
+                if (savedLeft < SystemParameters.VirtualScreenLeft) throw new Exception("Mini-player saved position not clamped");
+
+                // UpdateChecker SemVer, pre-release filtering, missing-asset, and SHA-256 parsing checks
+                if (!SemVer.TryParse("v0.5.0", out SemVer sv5) || !SemVer.TryParse("0.5.0-beta.1", out SemVer svPre) || sv5.CompareTo(svPre) <= 0)
+                    throw new Exception("SemVer precedence failed");
+                if (SemVer.TryParse("latest", out _) || SemVer.TryParse("1.2", out _) || SemVer.TryParse("1.2.x", out _))
+                    throw new Exception("Malformed SemVer accepted");
+                string mockReleases = "[{\"tag_name\":\"v0.6.0-rc.1\",\"prerelease\":true,\"draft\":false,\"html_url\":\"https://github.com/afrid995/OmniAudio/releases/tag/v0.6.0-rc.1\",\"body\":\"RC\",\"assets\":[]},"
+                    + "{\"tag_name\":\"v0.5.1\",\"prerelease\":false,\"draft\":false,\"html_url\":\"https://github.com/afrid995/OmniAudio/releases/tag/v0.5.1\",\"body\":\"Stable\",\"assets\":[{\"name\":\"OmniAudio-Setup-0.5.1.exe\",\"browser_download_url\":\"https://github.com/afrid995/OmniAudio/releases/download/v0.5.1/OmniAudio-Setup-0.5.1.exe\"}]}]";
+                UpdateCheckResult stableRes = UpdateChecker.ParseReleasesJson(mockReleases, "0.5.0", false);
+                if (!stableRes.Succeeded || !stableRes.UpdateAvailable || stableRes.LatestVersion != "0.5.1" || stableRes.ChecksumsUrl != null)
+                    throw new Exception("Stable release filter or missing checksum handling failed");
+                UpdateCheckResult preRes = UpdateChecker.ParseReleasesJson(mockReleases, "0.5.0", true);
+                if (!preRes.Succeeded || preRes.LatestVersion != "0.6.0-rc.1")
+                    throw new Exception("Prerelease filter failed");
+                if (UpdateChecker.ParseReleasesJson("{bad", "0.5.0", false).Succeeded)
+                    throw new Exception("Malformed release JSON accepted");
+                if (UpdateChecker.IsAllowedDownloadUrl("http://github.com/afrid995/OmniAudio/b.exe") || UpdateChecker.IsAllowedDownloadUrl("https://github.com/other/OmniAudio/b.exe") || !UpdateChecker.IsAllowedDownloadUrl("https://github.com/afrid995/OmniAudio/releases/download/v0.5.1/x.exe"))
+                    throw new Exception("Update URL ownership validation failed");
+                string mockSums = "Path : D:\\OmniAudio\\dist\\OmniAudio-Setup-0.5.1.exe\r\nHash : ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789\r\n";
+                if (UpdateChecker.ParseSha256Sums(mockSums, "OmniAudio-Setup-0.5.1.exe") != "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789")
+                    throw new Exception("SHA256SUMS Format-List parsing failed");
+
+                File.WriteAllText(Path.Combine(AppContext.BaseDirectory, "desktop-tests.txt"), "PASS: core regressions; profile roundtrip; preferences roundtrip; hotkey validation; mini-player sync/clamping; update-checker SemVer/filtering/SHA256; UI ViewModel checks. UTC=" + DateTime.UtcNow.ToString("O"));
                 return code;
             }
             finally { File.Delete(path); Directory.Delete(folder); }

@@ -1,0 +1,18 @@
+name: Feature Request
+description: Suggest an improvement within OmniAudio's driverless user-mode scope
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Note that virtual audio drivers and concurrent many-to-many per-app routing are out of scope for OmniAudio.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem & Proposed Improvement
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
