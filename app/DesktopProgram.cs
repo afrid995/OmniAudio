@@ -191,7 +191,7 @@ namespace OmniAudio
                     throw new Exception("Malformed release JSON accepted");
                 if (UpdateChecker.IsAllowedDownloadUrl("http://github.com/afrid995/OmniAudio/b.exe") || UpdateChecker.IsAllowedDownloadUrl("https://github.com/other/OmniAudio/b.exe") || !UpdateChecker.IsAllowedDownloadUrl("https://github.com/afrid995/OmniAudio/releases/download/v0.5.1/x.exe"))
                     throw new Exception("Update URL ownership validation failed");
-                string mockSums = "Path : D:\\OmniAudio\\dist\\OmniAudio-Setup-0.5.1.exe\r\nHash : ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789\r\n";
+                string mockSums = "Algorithm : SHA256\r\nHash      : ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789\r\nPath      : D:\\OmniAudio\\dist\\OmniAudio-Setup-0.5.1.exe\r\n";
                 if (UpdateChecker.ParseSha256Sums(mockSums, "OmniAudio-Setup-0.5.1.exe") != "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789")
                     throw new Exception("SHA256SUMS Format-List parsing failed");
 

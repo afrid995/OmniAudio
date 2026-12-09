@@ -215,19 +215,32 @@ namespace OmniAudio
         {
             if (String.IsNullOrWhiteSpace(text) || String.IsNullOrWhiteSpace(fileName)) return null;
             string currentPath = null;
-            foreach (string rawLine in text.Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries))
+            string currentHash = null;
+            foreach (string rawLine in text.Split(new[] { "\r\n", "\n", "\r" }, StringSplitOptions.None))
             {
                 string line = rawLine.Trim();
+                if (line.Length == 0 || line.StartsWith("Algorithm", StringComparison.OrdinalIgnoreCase))
+                {
+                    currentPath = null;
+                    currentHash = null;
+                    continue;
+                }
                 if (line.StartsWith("Path", StringComparison.OrdinalIgnoreCase) && line.Contains(":"))
                 {
                     currentPath = line.Substring(line.IndexOf(':') + 1).Trim();
+                    if (currentHash != null && Path.GetFileName(currentPath).Equals(fileName, StringComparison.OrdinalIgnoreCase))
+                        return currentHash;
                     continue;
                 }
                 if (line.StartsWith("Hash", StringComparison.OrdinalIgnoreCase) && line.Contains(":"))
                 {
                     string hash = line.Substring(line.IndexOf(':') + 1).Trim().ToUpperInvariant();
-                    if (currentPath != null && Path.GetFileName(currentPath).Equals(fileName, StringComparison.OrdinalIgnoreCase) && IsHex64(hash))
-                        return hash;
+                    if (IsHex64(hash))
+                    {
+                        currentHash = hash;
+                        if (currentPath != null && Path.GetFileName(currentPath).Equals(fileName, StringComparison.OrdinalIgnoreCase))
+                            return currentHash;
+                    }
                     continue;
                 }
                 string[] cols = line.Split(new[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
