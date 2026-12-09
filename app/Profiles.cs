@@ -62,4 +62,40 @@ namespace OmniAudio
             File.Move(temporary, path, true);
         }
     }
+
+    internal enum ThemePreference
+    {
+        System = 0,
+        Light = 1,
+        Dark = 2
+    }
+
+    internal sealed class AppPreferences
+    {
+        public ThemePreference Theme { get; set; } = ThemePreference.System;
+        public bool MinimizeToTrayOnClose { get; set; }
+    }
+
+    internal static class PreferencesStore
+    {
+        internal static readonly string FilePath = Path.Combine(ProfileStore.DirectoryPath, "settings.json");
+        internal static AppPreferences Read(string path)
+        {
+            if (!File.Exists(path)) return new AppPreferences();
+            if (new FileInfo(path).Length > 64 * 1024) throw new InvalidDataException("Settings file too large");
+            AppPreferences prefs = JsonSerializer.Deserialize<AppPreferences>(File.ReadAllText(path));
+            if (prefs == null || !Enum.IsDefined(typeof(ThemePreference), prefs.Theme))
+                throw new InvalidDataException("Invalid settings");
+            return prefs;
+        }
+        internal static void Save(string path, AppPreferences prefs)
+        {
+            if (prefs == null || !Enum.IsDefined(typeof(ThemePreference), prefs.Theme))
+                throw new InvalidDataException("Invalid settings");
+            Directory.CreateDirectory(Path.GetDirectoryName(path));
+            string temporary = path + ".tmp";
+            File.WriteAllText(temporary, JsonSerializer.Serialize(prefs, new JsonSerializerOptions { WriteIndented = true }));
+            File.Move(temporary, path, true);
+        }
+    }
 }

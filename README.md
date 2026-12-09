@@ -4,9 +4,10 @@
 
 OmniAudio routes live Windows system audio (or a single selected application's process tree) from a capture source to multiple physical output devices simultaneously, using native MMDevice/WASAPI APIs without installing virtual audio drivers. The capture source remains directly audible under Windows' normal playback path; OmniAudio controls apply to forwarded outputs.
 
-## Current Capabilities (v0.2.0 Validation Build)
+## Current Capabilities (v0.3.0 Validation Build)
 
-- **Native Desktop Application (`OmniAudio.Desktop.exe`):** Windows Forms UI with a process-isolated audio worker (`--engine` over same-user `NamedPipeServerStream`), per-user single-instance guard, system tray (`To tray`), light/dark themes, local profile persistence (`%LocalAppData%\OmniAudio\profiles.json`), and diagnostics export.
+- **Native WPF Desktop Application (`OmniAudio.Desktop.exe`):** Hardware-accelerated WPF UI on `.NET 10` (`net10.0-windows`) with six dedicated workspaces (**Overview**, **Devices**, **Audio**, **Profiles**, **Diagnostics**, **Settings**), keyboard shortcuts (`Ctrl+1`..`Ctrl+6`, `Ctrl+R`, `Ctrl+P`, `Ctrl+M`), `System`/`Light`/`Dark` themes, and a process-isolated audio worker (`--engine` over same-user `NamedPipeServerStream`).
+- **Enhanced System Tray (`NotifyIcon`):** Live status tooltip, `Open OmniAudio`, quick `Start / Stop routing`, `Pause / Resume`, `Master mute`, quick `Profiles` submenu, and `Exit`, paired with per-user single-instance protection and orphan-worker cleanup.
 - **Live Capture & Fan-Out:** Shared-mode endpoint loopback (`AUDCLNT_STREAMFLAGS_LOOPBACK`) and Windows process-tree loopback (`VAD\Process_Loopback`, build 20348+), bounded 3-second SPSC `StereoQueue` per output, and Windows shared-mode conversion to canonical 48 kHz stereo float32.
 - **Per-Output DSP:** Independent volume (`0–100%`), mute, manual delay (`0–2000 ms`), 3-band biquad EQ (`Bass 120 Hz`, `Mid 1 kHz`, `Treble 6 kHz`, `±12 dB`), 16-tap windowed-sinc resampling, and a bounded `±1000 ppm` occupancy-based drift servo.
 - **Acoustic Delay Calibration (`--calibrate` / UI `Calibrate delay`):** Uses the default Windows microphone and sequential `-34 dBFS` 250 ms chirps (`300–3000 Hz`) with cross-correlation and SNR gating (`SNR >= 4.0`) to measure relative acoustic arrival times and populate delay offsets.
@@ -49,7 +50,7 @@ Or run CLI diagnostics (`build\production\OmniAudio.exe` with `DOTNET_ROOT` set 
 
 ## Installation & Usage
 
-1. **Per-User Installer (Recommended):** Download `OmniAudio-Setup-0.2.0.exe` (unsigned validation build) and run it to install for your Windows account under `%LocalAppData%\Programs\OmniAudio`, or extract the portable `OmniAudio-0.2.0-win-x64.zip` and run `OmniAudio.Desktop.exe`. Both bundles are self-contained (`win-x64`) and require no `.NET` SDK or virtual driver.
+1. **Per-User Installer (Recommended):** Download `OmniAudio-Setup-0.3.0.exe` (unsigned validation build) and run it to install for your Windows account under `%LocalAppData%\Programs\OmniAudio`, or extract the portable `OmniAudio-0.3.0-win-x64.zip` and run `OmniAudio.Desktop.exe`. Both bundles are self-contained (`win-x64`) and require no `.NET` SDK or virtual driver.
 2. **Routing Audio:** Play normal audio on your capture source (or select a running windowed application under **Application**), check **Route** on one or more output devices, and click **Start routing**. Adjust **Master %**, per-output **Volume %**, **Mute**, **Delay ms** (`0–2000 ms`), **Selected EQ (dB)** (`Bass / Mid / Treble ±12 dB`), or **Calibrate delay** (when idle).
 
 ## Known Limitations (Unsigned Validation Build — Not Production-Certified)

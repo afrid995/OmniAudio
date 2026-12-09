@@ -1,7 +1,8 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Threading;
-using System.Windows.Forms;
+using System.Windows;
 
 namespace OmniAudio
 {
@@ -17,7 +18,8 @@ namespace OmniAudio
             {
                 if (args.Length == 2 && args[0] == "--engine") return WorkerHost.Run(args[1]).GetAwaiter().GetResult();
                 if (args.Length == 1 && args[0] == "--self-test") return DesktopTests();
-                bool smoke = args.Length == 1 && args[0] == "--smoke-test";
+                string captureDir = args.Length == 2 && args[0] == "--capture-ui" ? args[1] : null;
+                bool smoke = args.Length == 1 && args[0] == "--smoke-test" || captureDir != null;
                 Mutex singleInstance = null;
                 bool ownsInstance = true;
                 if (!smoke)
@@ -33,9 +35,11 @@ namespace OmniAudio
                 }
                 try
                 {
-                    Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);
-                    Application.EnableVisualStyles(); Application.SetCompatibleTextRenderingDefault(false);
-                    Application.Run(new MainWindow(smoke));
+                    // Avoid loading ~190 MB of D3D9on12/GPU shader compiler DLLs for a static 2D audio utility.
+                    System.Windows.Media.RenderOptions.ProcessRenderMode = System.Windows.Interop.RenderMode.SoftwareOnly;
+                    Application app = new Application { ShutdownMode = ShutdownMode.OnMainWindowClose };
+                    MainWindow window = new MainWindow(smoke, captureDir);
+                    app.Run(window);
                     return 0;
                 }
                 finally
@@ -50,7 +54,7 @@ namespace OmniAudio
             catch (Exception ex)
             {
                 if (args.Length > 0) { File.WriteAllText(Path.Combine(AppContext.BaseDirectory, "last-error.txt"), ex.ToString()); return 1; }
-                MessageBox.Show(ex.Message, "OmniAudio could not start", MessageBoxButtons.OK, MessageBoxIcon.Error); return 1;
+                MessageBox.Show(ex.Message, "OmniAudio could not start", MessageBoxButton.OK, MessageBoxImage.Error); return 1;
             }
         }
         private static void SignalExistingInstance()
@@ -83,7 +87,43 @@ namespace OmniAudio
                 loaded.Outputs[0].EqLow = 15;
                 bool eqRejected = false; try { loaded.Validate(); } catch (InvalidDataException) { eqRejected = true; }
                 if (!eqRejected) throw new Exception("Out-of-range EQ accepted");
-                File.WriteAllText(Path.Combine(AppContext.BaseDirectory, "desktop-tests.txt"), "PASS: core regressions; profile roundtrip; invalid profile rejection; worker configuration. UTC=" + DateTime.UtcNow.ToString("O"));
+
+                // UI state-management & preferences tests
+                string prefPath = Path.Combine(folder, "settings.json");
+                PreferencesStore.Save(prefPath, new AppPreferences { Theme = ThemePreference.Dark, MinimizeToTrayOnClose = true });
+                AppPreferences prefs = PreferencesStore.Read(prefPath);
+                if (prefs.Theme != ThemePreference.Dark || !prefs.MinimizeToTrayOnClose) throw new Exception("Preferences roundtrip failed");
+                File.Delete(prefPath);
+
+                MainViewModel vm = new MainViewModel();
+                EndpointSnapshot snap = new EndpointSnapshot(1, DateTime.UtcNow, false,
+                    new[] {
+                        new EndpointInfo("src-id", "Source Device", 1, "Desc", "Adapter", "Audio", 3),
+                        new EndpointInfo("out-id", "Output Device", 1, "Desc", "Adapter", "Audio", 1)
+                    },
+                    new[] { "src-id", "src-id", "src-id" }, new string[0]);
+                vm.ApplySnapshot(snap);
+                if (vm.ForwardableOutputs.Count != 1 || vm.ForwardableOutputs[0].Id != "out-id") throw new Exception("Direct source not excluded from forwardable outputs");
+                if (vm.AllDevices.Count != 2 || !vm.AllDevices[1].IsSource) throw new Exception("Direct source flag mismatch");
+                vm.ForwardableOutputs[0].Volume = 150;
+                if (vm.ForwardableOutputs[0].Volume != 100) throw new Exception("Output volume clamping failed");
+                vm.ForwardableOutputs[0].Delay = 3000;
+                if (vm.ForwardableOutputs[0].Delay != 2000) throw new Exception("Output delay clamping failed");
+                vm.MasterMuted = true;
+                if (vm.MasterVolume != 0) throw new Exception("Master mute failed");
+                Profile mutedProfile = new Profile { Name = "MasterMuted", Source = "src-id", Master = vm.MasterVolume, Outputs = new List<SavedOutput> { new SavedOutput { Id = "out-id", Selected = true, Volume = 80 } } };
+                if (WorkerHost.Configuration(mutedProfile).Outputs.Length != 1 || mutedProfile.Master != 0) throw new Exception("Master mute profile mismatch");
+                vm.MasterMuted = false;
+                if (vm.MasterVolume != 50) throw new Exception("Master unmute restore failed");
+                vm.ForwardableOutputs[0].Selected = true;
+                if (!vm.HasSelectedOutputs || vm.BuildProfile(true).Outputs.Count != 1) throw new Exception("Enable forwarded output failed");
+                vm.ForwardableOutputs[0].Selected = false;
+                if (vm.HasSelectedOutputs) throw new Exception("Disable forwarded output failed");
+                Profile missingOutProfile = new Profile { Name = "Missing", Master = 60, Outputs = new List<SavedOutput> { new SavedOutput { Id = "offline-id", Selected = true } } };
+                vm.RefreshProfileDisplay(new List<Profile> { missingOutProfile }, snap);
+                if (!vm.SavedProfiles[0].HasUnavailable) throw new Exception("Unavailable saved device not flagged");
+
+                File.WriteAllText(Path.Combine(AppContext.BaseDirectory, "desktop-tests.txt"), "PASS: core regressions; profile roundtrip; preferences roundtrip; UI ViewModel state/clamping/direct-source/unavailable-profile checks. UTC=" + DateTime.UtcNow.ToString("O"));
                 return code;
             }
             finally { File.Delete(path); Directory.Delete(folder); }

@@ -9,7 +9,7 @@ using System.Windows.Forms;
 using Microsoft.Win32;
 
 [assembly: AssemblyTitle("OmniAudio Setup")]
-[assembly: AssemblyVersion("0.2.0.0")]
+[assembly: AssemblyVersion("0.3.0.0")]
 internal static class Setup
 {
     private const string Marker = "OmniAudio-package-109fe47d-7f54-4a70-9822-cad0a350725d";
@@ -45,7 +45,7 @@ internal static class Setup
 #else
             using (Form form = new Form { Text = "Install OmniAudio", ClientSize = new Size(540, 240), StartPosition = FormStartPosition.CenterScreen, FormBorderStyle = FormBorderStyle.FixedDialog, MaximizeBox = false, Font = new Font("Segoe UI", 10) })
             {
-                Label text = new Label { Left = 24, Top = 24, Width = 490, Height = 135, Text = "OmniAudio 0.2.0 — Windows x64\r\n\r\nInstall for this account:\r\n" + InstallPath + "\r\n\r\nNo drivers, default-device changes or network access.\r\nUnsigned validation build; see known limitations." };
+                Label text = new Label { Left = 24, Top = 24, Width = 490, Height = 135, Text = "OmniAudio 0.3.0 — Windows x64\r\n\r\nInstall for this account:\r\n" + InstallPath + "\r\n\r\nNo drivers, default-device changes or network access.\r\nUnsigned validation build; see known limitations." };
                 Button install = new Button { Left = 370, Top = 180, Width = 140, Height = 36, Text = "Install" };
                 install.Click += delegate
                 {
@@ -96,7 +96,7 @@ internal static class Setup
             {
                 using (RegistryKey key = Registry.CurrentUser.CreateSubKey(RegistryPath))
                 {
-                    key.SetValue("DisplayName", "OmniAudio"); key.SetValue("DisplayVersion", "0.2.0");
+                    key.SetValue("DisplayName", "OmniAudio"); key.SetValue("DisplayVersion", "0.3.0");
                     key.SetValue("InstallLocation", destination); key.SetValue("DisplayIcon", Path.Combine(destination, "OmniAudio.Desktop.exe"));
                     key.SetValue("UninstallString", "\"" + Path.Combine(destination, "Uninstall.exe") + "\"");
                     key.SetValue("NoModify", 1); key.SetValue("NoRepair", 1);
