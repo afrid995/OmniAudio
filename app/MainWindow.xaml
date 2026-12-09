@@ -1,0 +1,458 @@
+<Window x:Class="OmniAudio.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="OmniAudio"
+        Width="1080" Height="740"
+        MinWidth="780" MinHeight="560"
+        WindowStartupLocation="CenterScreen"
+        Background="{DynamicResource BgCanvas}"
+        Foreground="{DynamicResource TextPrimary}">
+    <Window.Resources>
+        <ResourceDictionary Source="Styles.xaml"/>
+    </Window.Resources>
+
+    <Grid Background="{DynamicResource BgCanvas}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="184"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Left Navigation Rail -->
+        <Border Grid.Column="0" Background="{DynamicResource BgSurface}" BorderBrush="{DynamicResource BorderHairline}" BorderThickness="0,0,1,0" Padding="14,18">
+            <DockPanel LastChildFill="False">
+                <StackPanel DockPanel.Dock="Top" Margin="6,0,6,20">
+                    <TextBlock Text="OmniAudio" FontSize="19" FontWeight="SemiBold"/>
+                    <TextBlock Text="System audio router" FontSize="12" Foreground="{DynamicResource TextMuted}" Margin="0,2,0,0"/>
+                </StackPanel>
+
+                <StackPanel DockPanel.Dock="Top">
+                    <RadioButton x:Name="NavOverview" Style="{StaticResource NavButton}" GroupName="Nav" IsChecked="True" Tag="Overview" Click="OnNavClick" AutomationProperties.Name="Overview workspace">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Data="{StaticResource IconOverview}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" StrokeThickness="1.5" Width="18" Height="18" Stretch="Uniform" Margin="0,0,10,0"/>
+                            <TextBlock Text="Overview" VerticalAlignment="Center" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}"/>
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavDevices" Style="{StaticResource NavButton}" GroupName="Nav" Tag="Devices" Click="OnNavClick" AutomationProperties.Name="Devices workspace">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Data="{StaticResource IconDevices}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" StrokeThickness="1.5" Width="18" Height="18" Stretch="Uniform" Margin="0,0,10,0"/>
+                            <TextBlock Text="Devices" VerticalAlignment="Center" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}"/>
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavAudio" Style="{StaticResource NavButton}" GroupName="Nav" Tag="Audio" Click="OnNavClick" AutomationProperties.Name="Audio workspace">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Data="{StaticResource IconAudio}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" StrokeThickness="1.5" Width="18" Height="18" Stretch="Uniform" Margin="0,0,10,0"/>
+                            <TextBlock Text="Audio" VerticalAlignment="Center" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}"/>
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavProfiles" Style="{StaticResource NavButton}" GroupName="Nav" Tag="Profiles" Click="OnNavClick" AutomationProperties.Name="Profiles workspace">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Data="{StaticResource IconProfiles}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" StrokeThickness="1.5" Width="18" Height="18" Stretch="Uniform" Margin="0,0,10,0"/>
+                            <TextBlock Text="Profiles" VerticalAlignment="Center" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}"/>
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavDiagnostics" Style="{StaticResource NavButton}" GroupName="Nav" Tag="Diagnostics" Click="OnNavClick" AutomationProperties.Name="Diagnostics workspace">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Data="{StaticResource IconDiagnostics}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" StrokeThickness="1.5" Width="18" Height="18" Stretch="Uniform" Margin="0,0,10,0"/>
+                            <TextBlock Text="Diagnostics" VerticalAlignment="Center" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}"/>
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton x:Name="NavSettings" Style="{StaticResource NavButton}" GroupName="Nav" Tag="Settings" Click="OnNavClick" AutomationProperties.Name="Settings workspace">
+                        <StackPanel Orientation="Horizontal">
+                            <Path Data="{StaticResource IconSettings}" Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" StrokeThickness="1.5" Width="18" Height="18" Stretch="Uniform" Margin="0,0,10,0"/>
+                            <TextBlock Text="Settings" VerticalAlignment="Center" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}"/>
+                        </StackPanel>
+                    </RadioButton>
+                </StackPanel>
+
+                <StackPanel DockPanel.Dock="Bottom">
+                    <Button Content="Minimize to tray" Style="{StaticResource ActionButton}" Click="OnToTrayClick" HorizontalAlignment="Stretch" Margin="0,0,0,8"/>
+                    <TextBlock Text="v0.3.0 • Local processing" FontSize="11" Foreground="{DynamicResource TextMuted}" HorizontalAlignment="Center"/>
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <!-- Main Workspace Content -->
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Persistent Top Status & Transport Strip -->
+            <Border Grid.Row="0" Background="{DynamicResource BgSurface}" BorderBrush="{DynamicResource BorderHairline}" BorderThickness="0,0,0,1" Padding="24,14">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <Ellipse x:Name="StatusDot" Width="8" Height="8" Margin="0,0,10,0" VerticalAlignment="Center" Fill="{DynamicResource StatusIdle}"/>
+                        <TextBlock Text="{Binding StatusText}" FontSize="13" FontWeight="Medium" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal">
+                        <Button x:Name="PauseButton" Content="{Binding PauseActionText}" Style="{StaticResource ActionButton}" Click="OnPauseClick" IsEnabled="{Binding IsRunning}" Margin="0,0,8,0"/>
+                        <Button x:Name="PrimaryButton" Content="{Binding PrimaryActionText}" Style="{StaticResource PrimaryButton}" Click="OnPrimaryClick" IsEnabled="{Binding CanStart}"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Workspace Pages -->
+            <ScrollViewer Grid.Row="1" Background="{DynamicResource BgCanvas}" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Padding="20,16">
+                <Grid>
+                    <!-- 1. OVERVIEW WORKSPACE -->
+                    <StackPanel x:Name="PageOverview" Visibility="Visible">
+                        <TextBlock Text="Overview" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,16"/>
+
+                        <!-- Capture Source Card -->
+                        <Border Style="{StaticResource SurfaceCard}" Margin="0,0,0,16">
+                            <StackPanel>
+                                <TextBlock Text="Audio source" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="16"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Grid.Column="0">
+                                        <TextBlock Text="Capture from" FontSize="12" Foreground="{DynamicResource TextSecondary}" Margin="0,0,0,4"/>
+                                        <ComboBox x:Name="SourceCombo" ItemsSource="{Binding SourceChoices}" DisplayMemberPath="Name" SelectionChanged="OnSourceSelectionChanged" AutomationProperties.Name="Capture source"/>
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="2">
+                                        <TextBlock Text="Application filter" FontSize="12" Foreground="{DynamicResource TextSecondary}" Margin="0,0,0,4"/>
+                                        <ComboBox x:Name="AppCombo" ItemsSource="{Binding AppChoices}" DisplayMemberPath="Name" DropDownOpened="OnAppDropDownOpened" SelectionChanged="OnAppSelectionChanged" AutomationProperties.Name="Application capture filter"/>
+                                    </StackPanel>
+                                </Grid>
+                                <Border Background="{DynamicResource BgSubtle}" CornerRadius="6" Padding="12,8" Margin="0,12,0,0">
+                                    <StackPanel>
+                                        <TextBlock FontSize="12" FontWeight="Medium" Text="{Binding ResolvedSourceName, StringFormat=Direct source: {0}}"/>
+                                        <TextBlock FontSize="12" Foreground="{DynamicResource TextSecondary}" TextWrapping="Wrap" Margin="0,2,0,0"
+                                                   Text="The direct source plays normally through Windows and is never routed back to itself. Volume, mute, EQ, and delay below apply only to forwarded outputs."/>
+                                    </StackPanel>
+                                </Border>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Master Control + Real Capture Level -->
+                        <Border Style="{StaticResource SurfaceCard}" Margin="0,0,0,16">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="130"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="52"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="10"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+                                <TextBlock Grid.Row="0" Grid.Column="0" Text="Forwarded master" FontSize="13" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                                <Slider Grid.Row="0" Grid.Column="1" Minimum="0" Maximum="100" Value="{Binding MasterVolume, Mode=TwoWay}" Style="{StaticResource AudioSlider}" Margin="8,0" AutomationProperties.Name="Forwarded master volume"/>
+                                <TextBlock Grid.Row="0" Grid.Column="2" Text="{Binding MasterVolume, StringFormat={}{0}%}" FontFamily="Consolas" FontSize="13" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                                <ToggleButton Grid.Row="0" Grid.Column="3" Content="Mute forwarded" IsChecked="{Binding MasterMuted, Mode=TwoWay}" Style="{StaticResource MuteToggle}" Margin="12,0,0,0"/>
+
+                                <TextBlock Grid.Row="2" Grid.Column="0" Text="Capture peak" FontSize="12" Foreground="{DynamicResource TextSecondary}" VerticalAlignment="Center"/>
+                                <ProgressBar Grid.Row="2" Grid.Column="1" Minimum="0" Maximum="100" Value="{Binding CapturePeakPercent, Mode=OneWay}" Height="6" Margin="8,0"
+                                             Background="{DynamicResource BgSubtle}" Foreground="{DynamicResource AccentPrimary}" BorderThickness="0"/>
+                                <TextBlock Grid.Row="2" Grid.Column="2" Text="{Binding CapturePeak, StringFormat={}{0:F2}}" FontFamily="Consolas" FontSize="12" Foreground="{DynamicResource TextMuted}" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                            </Grid>
+                        </Border>
+
+                        <!-- Forwarded Outputs -->
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                            <TextBlock Text="Forwarded outputs" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                            <TextBlock Text="Select one or more devices to receive forwarded audio" FontSize="12" Foreground="{DynamicResource TextMuted}" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                        </StackPanel>
+
+                        <ItemsControl ItemsSource="{Binding ForwardableOutputs}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource SurfaceCard}" Padding="14,12" Margin="0,0,0,8">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="Auto"/>
+                                                <ColumnDefinition Width="*" MinWidth="120"/>
+                                                <ColumnDefinition Width="116"/>
+                                                <ColumnDefinition Width="42"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+                                            <CheckBox Grid.Column="0" IsChecked="{Binding Selected, Mode=TwoWay}" Style="{StaticResource SwitchCheckBox}" VerticalAlignment="Center" Margin="0,0,10,0" AutomationProperties.Name="{Binding Name}"/>
+                                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                                <TextBlock Text="{Binding Name}" FontSize="13" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+                                                <StackPanel Orientation="Horizontal" Margin="0,2,0,0">
+                                                    <TextBlock Text="{Binding StateText}" FontSize="11" Foreground="{DynamicResource TextMuted}"/>
+                                                    <TextBlock Text=" • " FontSize="11" Foreground="{DynamicResource TextMuted}"/>
+                                                    <TextBlock Text="{Binding StreamState}" FontSize="11" Foreground="{DynamicResource TextSecondary}"/>
+                                                </StackPanel>
+                                            </StackPanel>
+                                            <Slider Grid.Column="2" Minimum="0" Maximum="100" Value="{Binding Volume, Mode=TwoWay}" Style="{StaticResource AudioSlider}" Margin="8,0"/>
+                                            <TextBlock Grid.Column="3" Text="{Binding Volume, StringFormat={}{0}%}" FontFamily="Consolas" FontSize="12" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                                            <ToggleButton Grid.Column="4" Content="Mute" IsChecked="{Binding Muted, Mode=TwoWay}" Style="{StaticResource MuteToggle}" VerticalAlignment="Center"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <!-- 2. DEVICES WORKSPACE -->
+                    <StackPanel x:Name="PageDevices" Visibility="Collapsed">
+                        <TextBlock Text="Devices" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,6"/>
+                        <TextBlock Text="All detected audio endpoints, stream formats, and per-device settings" FontSize="12" Foreground="{DynamicResource TextSecondary}" Margin="0,0,0,16"/>
+
+                        <ItemsControl ItemsSource="{Binding AllDevices}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource SurfaceCard}" Padding="16,14" Margin="0,0,0,10">
+                                        <StackPanel>
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                </Grid.ColumnDefinitions>
+                                                <StackPanel Grid.Column="0">
+                                                    <TextBlock Text="{Binding Name}" FontSize="14" FontWeight="SemiBold"/>
+                                                    <TextBlock FontSize="12" Foreground="{DynamicResource TextSecondary}" Margin="0,2,0,0">
+                                                        <Run Text="{Binding StateText, Mode=OneWay}"/>
+                                                        <Run Text=" • "/>
+                                                        <Run Text="{Binding Adapter, Mode=OneWay}"/>
+                                                        <Run Text=" ("/>
+                                                        <Run Text="{Binding Enumerator, Mode=OneWay}"/>
+                                                        <Run Text=")"/>
+                                                    </TextBlock>
+                                                    <TextBlock Text="{Binding StreamFormat}" FontSize="11" FontFamily="Consolas" Foreground="{DynamicResource TextMuted}" Margin="0,2,0,0"/>
+                                                </StackPanel>
+                                                <TextBlock Grid.Column="1" Text="{Binding StreamState}" FontSize="12" FontWeight="Medium" VerticalAlignment="Center" Margin="12,0"/>
+                                                <CheckBox Grid.Column="2" IsChecked="{Binding Selected, Mode=TwoWay}" Content="Route" VerticalAlignment="Center">
+                                                    <CheckBox.Style>
+                                                        <Style TargetType="CheckBox" BasedOn="{StaticResource SwitchCheckBox}">
+                                                            <Style.Triggers>
+                                                                <DataTrigger Binding="{Binding CanRoute}" Value="False">
+                                                                    <Setter Property="Visibility" Value="Collapsed"/>
+                                                                </DataTrigger>
+                                                            </Style.Triggers>
+                                                        </Style>
+                                                    </CheckBox.Style>
+                                                </CheckBox>
+                                            </Grid>
+
+                                            <!-- Expandable Advanced Device Settings (hidden for direct source) -->
+                                            <Expander Header="Advanced settings" Margin="0,10,0,0" Foreground="{DynamicResource TextSecondary}">
+                                                <Expander.Style>
+                                                    <Style TargetType="Expander">
+                                                        <Style.Triggers>
+                                                            <DataTrigger Binding="{Binding CanRoute}" Value="False">
+                                                                <Setter Property="Visibility" Value="Collapsed"/>
+                                                            </DataTrigger>
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </Expander.Style>
+                                                <Grid Margin="0,10,0,0">
+                                                    <Grid.ColumnDefinitions>
+                                                        <ColumnDefinition Width="110"/>
+                                                        <ColumnDefinition Width="*"/>
+                                                        <ColumnDefinition Width="64"/>
+                                                    </Grid.ColumnDefinitions>
+                                                    <Grid.RowDefinitions>
+                                                        <RowDefinition Height="Auto"/>
+                                                        <RowDefinition Height="8"/>
+                                                        <RowDefinition Height="Auto"/>
+                                                        <RowDefinition Height="8"/>
+                                                        <RowDefinition Height="Auto"/>
+                                                    </Grid.RowDefinitions>
+                                                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Volume" VerticalAlignment="Center" FontSize="12"/>
+                                                    <Slider Grid.Row="0" Grid.Column="1" Minimum="0" Maximum="100" Value="{Binding Volume, Mode=TwoWay}" Style="{StaticResource AudioSlider}"/>
+                                                    <TextBlock Grid.Row="0" Grid.Column="2" Text="{Binding Volume, StringFormat={}{0}%}" FontFamily="Consolas" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+
+                                                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Delay" VerticalAlignment="Center" FontSize="12"/>
+                                                    <Slider Grid.Row="2" Grid.Column="1" Minimum="0" Maximum="2000" Value="{Binding Delay, Mode=TwoWay}" Style="{StaticResource AudioSlider}"/>
+                                                    <TextBlock Grid.Row="2" Grid.Column="2" Text="{Binding Delay, StringFormat={}{0} ms}" FontFamily="Consolas" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+
+                                                    <TextBlock Grid.Row="4" Grid.Column="0" Text="Mute" VerticalAlignment="Center" FontSize="12"/>
+                                                    <ToggleButton Grid.Row="4" Grid.Column="1" HorizontalAlignment="Left" Content="Mute output" IsChecked="{Binding Muted, Mode=TwoWay}" Style="{StaticResource MuteToggle}"/>
+                                                </Grid>
+                                            </Expander>
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <!-- 3. AUDIO WORKSPACE -->
+                    <StackPanel x:Name="PageAudio" Visibility="Collapsed">
+                        <TextBlock Text="Audio" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,16"/>
+
+                        <Border Style="{StaticResource SurfaceCard}" Margin="0,0,0,16">
+                            <StackPanel>
+                                <Grid Margin="0,0,0,14">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel>
+                                        <TextBlock Text="Per-output equalizer and delay" FontSize="14" FontWeight="SemiBold"/>
+                                        <TextBlock Text="Select a forwarded output to tune its 3-band EQ and manual delay" FontSize="12" Foreground="{DynamicResource TextSecondary}" Margin="0,2,0,0"/>
+                                    </StackPanel>
+                                    <ComboBox Grid.Column="1" Width="260" ItemsSource="{Binding ForwardableOutputs}" SelectedItem="{Binding SelectedAudioDevice, Mode=TwoWay}" DisplayMemberPath="Name" VerticalAlignment="Center"/>
+                                </Grid>
+
+                                <Grid DataContext="{Binding SelectedAudioDevice}">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="120"/>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="64"/>
+                                    </Grid.ColumnDefinitions>
+                                    <Grid.RowDefinitions>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="10"/>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="10"/>
+                                        <RowDefinition Height="Auto"/>
+                                        <RowDefinition Height="10"/>
+                                        <RowDefinition Height="Auto"/>
+                                    </Grid.RowDefinitions>
+
+                                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Bass (120 Hz)" VerticalAlignment="Center" FontSize="13"/>
+                                    <Slider Grid.Row="0" Grid.Column="1" Minimum="-12" Maximum="12" Value="{Binding EqLow, Mode=TwoWay}" Style="{StaticResource AudioSlider}"/>
+                                    <TextBlock Grid.Row="0" Grid.Column="2" Text="{Binding EqLow, StringFormat={}{0:+#;-#;0} dB}" FontFamily="Consolas" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+
+                                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Mid (1 kHz)" VerticalAlignment="Center" FontSize="13"/>
+                                    <Slider Grid.Row="2" Grid.Column="1" Minimum="-12" Maximum="12" Value="{Binding EqMid, Mode=TwoWay}" Style="{StaticResource AudioSlider}"/>
+                                    <TextBlock Grid.Row="2" Grid.Column="2" Text="{Binding EqMid, StringFormat={}{0:+#;-#;0} dB}" FontFamily="Consolas" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+
+                                    <TextBlock Grid.Row="4" Grid.Column="0" Text="Treble (6 kHz)" VerticalAlignment="Center" FontSize="13"/>
+                                    <Slider Grid.Row="4" Grid.Column="1" Minimum="-12" Maximum="12" Value="{Binding EqHigh, Mode=TwoWay}" Style="{StaticResource AudioSlider}"/>
+                                    <TextBlock Grid.Row="4" Grid.Column="2" Text="{Binding EqHigh, StringFormat={}{0:+#;-#;0} dB}" FontFamily="Consolas" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+
+                                    <TextBlock Grid.Row="6" Grid.Column="0" Text="Manual delay" VerticalAlignment="Center" FontSize="13"/>
+                                    <Slider Grid.Row="6" Grid.Column="1" Minimum="0" Maximum="2000" Value="{Binding Delay, Mode=TwoWay}" Style="{StaticResource AudioSlider}"/>
+                                    <TextBlock Grid.Row="6" Grid.Column="2" Text="{Binding Delay, StringFormat={}{0} ms}" FontFamily="Consolas" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+                                </Grid>
+
+                                <Button Content="Reset EQ flat" Style="{StaticResource ActionButton}" Click="OnResetEqClick" HorizontalAlignment="Left" Margin="0,14,0,0"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Acoustic Calibration & Clock Drift -->
+                        <Border Style="{StaticResource SurfaceCard}">
+                            <StackPanel>
+                                <TextBlock Text="Synchronization and calibration" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                                <CheckBox Content="Compensate clock drift (±1000 ppm bounded queue servo)" IsChecked="{Binding AdaptiveDrift, Mode=TwoWay}" Style="{StaticResource SwitchCheckBox}" Margin="0,0,0,10"/>
+                                <TextBlock FontSize="12" Foreground="{DynamicResource TextSecondary}" TextWrapping="Wrap" Margin="0,0,0,12"
+                                           Text="Drift compensation stabilizes buffer occupancy over time. Acoustic latency depends on wireless/hardware buffering and requires microphone calibration or manual delay tuning."/>
+                                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                                    <Button Content="Calibrate delay" Style="{StaticResource PrimaryButton}" Click="OnCalibrateClick" IsEnabled="{Binding CanCalibrate}"/>
+                                    <TextBlock Text="Stop routing first; emits a brief -34 dBFS chirp and measures via default microphone" FontSize="12" Foreground="{DynamicResource TextMuted}" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                                </StackPanel>
+                                <TextBox Text="{Binding CalibrationReport, Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" FontFamily="Consolas" FontSize="12" MinHeight="64" Background="{DynamicResource BgSubtle}" BorderThickness="0"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+
+                    <!-- 4. PROFILES WORKSPACE -->
+                    <StackPanel x:Name="PageProfiles" Visibility="Collapsed">
+                        <TextBlock Text="Profiles" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,16"/>
+                        <Border Style="{StaticResource SurfaceCard}" Margin="0,0,0,16">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+                                <TextBox x:Name="ProfileNameBox" Text="{Binding ProfileNameInput, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Profile name"/>
+                                <Button Grid.Column="1" Content="Save profile" Style="{StaticResource PrimaryButton}" Click="OnSaveProfileClick" Margin="8,0,0,0"/>
+                                <Button Grid.Column="2" Content="Rename selected" Style="{StaticResource ActionButton}" Click="OnRenameProfileClick" Margin="8,0,0,0"/>
+                            </Grid>
+                        </Border>
+
+                        <ItemsControl x:Name="ProfilesList" ItemsSource="{Binding SavedProfiles}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Style="{StaticResource SurfaceCard}" Padding="14,12" Margin="0,0,0,8">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+                                            <StackPanel>
+                                                <TextBlock Text="{Binding Name}" FontSize="14" FontWeight="SemiBold"/>
+                                                <TextBlock Text="{Binding Summary}" FontSize="12" Foreground="{DynamicResource TextSecondary}" Margin="0,2,0,0"/>
+                                                <TextBlock Text="{Binding UnavailableNote}" FontSize="11" Foreground="{DynamicResource StatusWarn}" Margin="0,4,0,0">
+                                                    <TextBlock.Style>
+                                                        <Style TargetType="TextBlock">
+                                                            <Style.Triggers>
+                                                                <DataTrigger Binding="{Binding HasUnavailable}" Value="False">
+                                                                    <Setter Property="Visibility" Value="Collapsed"/>
+                                                                </DataTrigger>
+                                                            </Style.Triggers>
+                                                        </Style>
+                                                    </TextBlock.Style>
+                                                </TextBlock>
+                                            </StackPanel>
+                                            <Button Grid.Column="1" Content="Load" Style="{StaticResource ActionButton}" Tag="{Binding}" Click="OnLoadProfileClick" VerticalAlignment="Center" Margin="8,0"/>
+                                            <Button Grid.Column="2" Content="Delete" Style="{StaticResource ActionButton}" Tag="{Binding}" Click="OnDeleteProfileClick" VerticalAlignment="Center"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+
+                    <!-- 5. DIAGNOSTICS WORKSPACE -->
+                    <StackPanel x:Name="PageDiagnostics" Visibility="Collapsed">
+                        <Grid Margin="0,0,0,16">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+                            <StackPanel>
+                                <TextBlock Text="Diagnostics" FontSize="20" FontWeight="SemiBold"/>
+                                <TextBlock Text="Live WASAPI capture/render telemetry and queue health" FontSize="12" Foreground="{DynamicResource TextSecondary}" Margin="0,2,0,0"/>
+                            </StackPanel>
+                            <Button Grid.Column="1" Content="Export diagnostics" Style="{StaticResource ActionButton}" Click="OnExportDiagnosticsClick" VerticalAlignment="Center"/>
+                        </Grid>
+                        <Border Style="{StaticResource SurfaceCard}">
+                            <TextBox Text="{Binding DiagnosticReport, Mode=OneWay}" IsReadOnly="True" AcceptsReturn="True" TextWrapping="Wrap"
+                                     VerticalScrollBarVisibility="Auto" FontFamily="Consolas" FontSize="12" MinHeight="380" BorderThickness="0" Background="{DynamicResource BgSurface}"/>
+                        </Border>
+                    </StackPanel>
+
+                    <!-- 6. SETTINGS WORKSPACE -->
+                    <StackPanel x:Name="PageSettings" Visibility="Collapsed">
+                        <TextBlock Text="Settings" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,16"/>
+                        <Border Style="{StaticResource SurfaceCard}" Margin="0,0,0,16">
+                            <StackPanel>
+                                <TextBlock Text="Appearance" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="Theme" Width="100" VerticalAlignment="Center" FontSize="13"/>
+                                    <RadioButton x:Name="ThemeSystem" Content="System default" GroupName="ThemeMode" Tag="System" Click="OnThemeRadioClick" Margin="0,0,14,0" Foreground="{DynamicResource TextPrimary}"/>
+                                    <RadioButton x:Name="ThemeLight" Content="Light" GroupName="ThemeMode" Tag="Light" Click="OnThemeRadioClick" Margin="0,0,14,0" Foreground="{DynamicResource TextPrimary}"/>
+                                    <RadioButton x:Name="ThemeDark" Content="Dark" GroupName="ThemeMode" Tag="Dark" Click="OnThemeRadioClick" Foreground="{DynamicResource TextPrimary}"/>
+                                </StackPanel>
+                            </StackPanel>
+                        </Border>
+
+                        <Border Style="{StaticResource SurfaceCard}" Margin="0,0,0,16">
+                            <StackPanel>
+                                <TextBlock Text="System tray" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                                <CheckBox Content="Minimize to system tray when closing window" IsChecked="{Binding MinimizeToTrayOnClose, Mode=TwoWay}" Checked="OnPrefsChanged" Unchecked="OnPrefsChanged" Style="{StaticResource SwitchCheckBox}"/>
+                            </StackPanel>
+                        </Border>
+
+                        <Border Style="{StaticResource SurfaceCard}">
+                            <StackPanel>
+                                <TextBlock Text="About OmniAudio" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,6"/>
+                                <TextBlock Text="Version 0.3.0 (win-x64, .NET 10 LTS, user-mode MMDevice/WASAPI)" FontSize="13"/>
+                                <TextBlock Text="Driverless system-wide audio forwarding with isolated worker IPC, per-output volume/mute/delay/EQ, and optional chirp calibration. Unsigned validation build."
+                                           FontSize="12" Foreground="{DynamicResource TextSecondary}" TextWrapping="Wrap" Margin="0,6,0,0"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </Grid>
+            </ScrollViewer>
+        </Grid>
+    </Grid>
+</Window>
