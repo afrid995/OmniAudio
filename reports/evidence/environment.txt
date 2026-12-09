@@ -1,0 +1,74 @@
+﻿Inspection date: 2026-12-08 (Asia/Calcutta)
+
+
+Caption        : Microsoft Windows 11 Home Single Language
+Version        : 10.0.26300
+BuildNumber    : 26300
+OSArchitecture : 64-bit
+
+
+
+
+
+DisplayVersion : 26H2
+CurrentBuild   : 26300
+UBR            : 9974
+EditionID      : CoreSingleLanguage
+
+
+
+
+Name                  Status
+----                  ------
+AudioEndpointBuilder Running
+Audiosrv             Running
+
+
+
+Name                                                  Manufacturer         Status
+----                                                  ------------         ------
+NVIDIA High Definition Audio                          NVIDIA               OK    
+Realtek High Definition Audio                         Realtek              OK    
+Intel® Smart Sound Technology for Digital Microphones Intel(R) Corporation OK    
+NVIDIA Virtual Audio Device (Wave Extensible) (WDM)   NVIDIA               OK    
+Intel® Smart Sound Technology for Bluetooth® Audio    Intel(R) Corporation OK    
+
+
+
+
+Release : 534296
+Version : 4.8.10008
+
+
+
+
+Name       Source                               
+----       ------                               
+git.exe    C:\Program Files\Git\cmd\git.exe     
+g++.exe    C:\MinGW\bin\g++.exe                 
+python.exe C:\Program Files\Python312\python.exe
+
+
+Visual Studio installation inventory:
+[]
+Windows SDK include directories:
+
+Name        
+----        
+10.0.22621.0
+10.0.26100.0
+
+
+C# compiler:
+Microsoft (R) Visual C# Compiler version 14.8.10001.0
+
+for C# 5
+GCC version and target:
+g++.exe (MinGW.org GCC-6.3.0-1) 6.3.0
+Copyright (C) 2016 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+mingw32
+Git:
+git version 2.50.0.windows.2

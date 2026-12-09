@@ -1,0 +1,80 @@
+Render endpoint snapshot (indexes are valid only for this enumeration):
+[0] UNPLUGGED | Headphones (KDM-A1 EverGreen)
+    {0.0.0.00000000}.{02e84fcd-9f86-4fbb-95a9-76dabd35d73b}
+[1] NOT_PRESENT | Headset Earphone (realme Pocket Speaker Hands-Free)
+    {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae}
+[2] ACTIVE | Headphones (realme Buds N1)
+    {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+[3] UNPLUGGED | Headphones (Ashraf's Buds )
+    {0.0.0.00000000}.{2bfc9ef1-fb53-4f4a-a195-fcd437eb54c4}
+[4] UNPLUGGED | Speakers (realme Pocket Speaker)
+    {0.0.0.00000000}.{2c74a81e-3eeb-443b-97e4-b500cca1f0f7}
+[5] NOT_PRESENT | Headset (Boult Audio Airbass Hands-Free)
+    {0.0.0.00000000}.{4fed4ec0-681a-4a40-b90e-0338971b2a7b}
+[6] NOT_PRESENT | Headset (KDM-A1 EverGreen Hands-Free)
+    {0.0.0.00000000}.{56ed4651-f242-4af8-b390-f24930c72a74}
+[7] UNPLUGGED | Headphones (Redmi Buds 4 Active)
+    {0.0.0.00000000}.{6cbc6bf6-ecc7-43d6-9b75-fad31e95ffb4}
+[8] NOT_PRESENT | Headset (Redmi Buds 4 Active Hands-Free)
+    {0.0.0.00000000}.{731716b5-76ef-4c78-a769-731d06c66e54}
+[9] NOT_PRESENT | Headset (Boult Audio Airbass Hands-Free)
+    {0.0.0.00000000}.{79655809-50bd-402c-a2ae-d96f8a3404e6}
+[10] UNPLUGGED | Headphones (Noise Buds VS404)
+    {0.0.0.00000000}.{7e3ea124-b575-452e-b54f-75f9335875a5}
+[11] NOT_PRESENT | DigitalOutput (NVIDIA High Definition Audio)
+    {0.0.0.00000000}.{8112482e-0f59-4a45-9bdd-71e479068eb4}
+[12] NOT_PRESENT | Headset (Airdopes 141 Hands-Free)
+    {0.0.0.00000000}.{94ae71f4-1bf6-4862-b2fc-2e48914c9d1a}
+[13] UNPLUGGED | Headphone (Realtek(R) Audio)
+    {0.0.0.00000000}.{9fdd4e7f-2daf-49e8-b3e8-7ef84a194405}
+[14] ACTIVE | Speaker (Realtek(R) Audio)
+    {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+[15] UNPLUGGED | Headphones (JBL TUNE120TWS)
+    {0.0.0.00000000}.{a0dacea6-f208-41bc-b0c1-9710418b76f6}
+[16] UNPLUGGED | Headphones (2- Boult Audio Airbass)
+    {0.0.0.00000000}.{ac6fdafe-f911-48c0-9f55-178432cf4a5d}
+[17] UNPLUGGED | Headphones (OnePlus Buds 4)
+    {0.0.0.00000000}.{b27d0b08-771b-4a7d-afee-facec03623ef}
+[18] NOT_PRESENT | NVIDIA Output (NVIDIA High Definition Audio)
+    {0.0.0.00000000}.{b90ae19f-1adb-478c-9690-11637c5f78f5}
+[19] NOT_PRESENT | Optoma XGA (NVIDIA High Definition Audio)
+    {0.0.0.00000000}.{c5500bc3-75a5-46c2-87af-01b68356e10b}
+[20] NOT_PRESENT | Headset (Velocity S1 Hands-Free)
+    {0.0.0.00000000}.{ccba5cd0-29d7-49b9-9acf-854811569f42}
+[21] UNPLUGGED | Headphones (2- KDM-A1 EverGreen)
+    {0.0.0.00000000}.{d90a4e86-6130-44ee-a072-658a63681f22}
+[22] NOT_PRESENT | Digital Output ()
+    {0.0.0.00000000}.{dcfb2117-caf6-455c-bebd-343621714328}
+[23] NOT_PRESENT | SONY PJ (NVIDIA High Definition Audio)
+    {0.0.0.00000000}.{f2683156-521f-446b-a90d-67ecfa425bac}
+[24] UNPLUGGED | Headphones (BLAUPUNKT BT)
+    {0.0.0.00000000}.{f3449077-29e4-4ef3-8fe5-432eb8a13964}
+Playing 3 seconds, 440 Hz, -34 dBFS peak on 2 explicitly selected endpoint(s). Ctrl+C stops.
+RESULT Speaker (Realtek(R) Audio) | {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+  SESSION read-only scalar=1; muted=False; volume HRESULT=0x00000000; mute HRESULT=0x00000000
+  CLOCK frequency=384000; HRESULT=0x00000000
+  INITIALIZED 48000 Hz, 2 channels, float32/32; buffer=4800 frames; API latency=0 ms (not acoustic latency)
+  BUFFER duration=100 ms; nominal signal=3000 ms; latency raw=0 x100ns; QPC frequency=10000000
+  STREAM_DRAINED submitted=144000 frames; events=291; legacy post-Start elapsed=2893 ms
+  PREFILL frames=4800; padding after prefill=4800; padding before Start=4800; prefill-to-start ms=0.161
+  TIMING Start-call ms=278.586; start-entry-to-drain ms=3171.732; last-submit-to-drain ms=99.961; start-entry QPC=1778420665245
+  padding samples=292; first=0; startup-empty=1; later-empty-while-feeding=0; max service gap ms=28.217; first16=[0,4800,4320,4320,4320,4320,4320,4320,4320,4320,4320,4320,4320,4320,4320,4320] (observations, not acoustic underrun proof)
+  CLOCK first position=38400; QPC100ns=1778423455993; HRESULT=0x00000000; final position=1144376; QPC100ns=1778452382629; HRESULT=0x00000000
+  CLOCK position delta ms=2880.146 (device/API clock, not acoustic timing; S_FALSE readings are approximate)
+  STOP HRESULT=0x00000000
+  RELEASED stream resources; AUDIBLE=UNCONFIRMED; SYNC=NOT_MEASURED
+RESULT Headphones (realme Buds N1) | {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+  SESSION read-only scalar=1; muted=False; volume HRESULT=0x00000000; mute HRESULT=0x00000000
+  CLOCK frequency=384000; HRESULT=0x00000000
+  INITIALIZED 48000 Hz, 2 channels, float32/32; buffer=4800 frames; API latency=0 ms (not acoustic latency)
+  BUFFER duration=100 ms; nominal signal=3000 ms; latency raw=0 x100ns; QPC frequency=10000000
+  STREAM_DRAINED submitted=144000 frames; events=301; legacy post-Start elapsed=3001 ms
+  PREFILL frames=4800; padding after prefill=4800; padding before Start=4800; prefill-to-start ms=625.519
+  TIMING Start-call ms=478.315; start-entry-to-drain ms=3479.381; last-submit-to-drain ms=100.149; start-entry QPC=1778420666224
+  padding samples=302; first=4320; startup-empty=0; later-empty-while-feeding=0; max service gap ms=26.264; first16=[4320,4800,4800,3840,4320,4320,4320,4320,4320,4800,4320,4320,4320,4320,4320,4320] (observations, not acoustic underrun proof)
+  CLOCK first position=0; QPC100ns=1778425449411; HRESULT=0x00000000; final position=1071592; QPC100ns=1778455460062; HRESULT=0x00000000
+  CLOCK position delta ms=2790.604 (device/API clock, not acoustic timing; S_FALSE readings are approximate)
+  STOP HRESULT=0x00000000
+  RELEASED stream resources; AUDIBLE=UNCONFIRMED; SYNC=NOT_MEASURED
+API streams completed: 2/2. Audible output requires human confirmation; synchronization is not implemented.
+Probe exit code: 0

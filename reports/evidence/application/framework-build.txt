@@ -1,0 +1,1 @@
+BUILD PASS: build\OmniAudio.Probe.exe (x64, C# 5, .NET Framework 4.x)

@@ -1,0 +1,11 @@
+build/
+*.user
+*.suo
+*.tmp
+*.log
+last-error.txt
+.vs/
+.tools/
+obj/
+bin/
+dist/

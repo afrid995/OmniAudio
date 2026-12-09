@@ -1,0 +1,82 @@
+Render endpoint snapshot (indexes are valid only for this enumeration):
+[0] UNPLUGGED | Headphones (KDM-A1 EverGreen)
+    {0.0.0.00000000}.{02e84fcd-9f86-4fbb-95a9-76dabd35d73b}
+[1] NOT_PRESENT | Headset Earphone (realme Pocket Speaker Hands-Free)
+    {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae}
+[2] ACTIVE | Headphones (realme Buds N1)
+    {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+[3] UNPLUGGED | Headphones (Ashraf's Buds )
+    {0.0.0.00000000}.{2bfc9ef1-fb53-4f4a-a195-fcd437eb54c4}
+[4] UNPLUGGED | Speakers (realme Pocket Speaker)
+    {0.0.0.00000000}.{2c74a81e-3eeb-443b-97e4-b500cca1f0f7}
+[5] NOT_PRESENT | Headset (Boult Audio Airbass Hands-Free)
+    {0.0.0.00000000}.{4fed4ec0-681a-4a40-b90e-0338971b2a7b}
+[6] NOT_PRESENT | Headset (KDM-A1 EverGreen Hands-Free)
+    {0.0.0.00000000}.{56ed4651-f242-4af8-b390-f24930c72a74}
+[7] UNPLUGGED | Headphones (Redmi Buds 4 Active)
+    {0.0.0.00000000}.{6cbc6bf6-ecc7-43d6-9b75-fad31e95ffb4}
+[8] NOT_PRESENT | Headset (Redmi Buds 4 Active Hands-Free)
+    {0.0.0.00000000}.{731716b5-76ef-4c78-a769-731d06c66e54}
+[9] NOT_PRESENT | Headset (Boult Audio Airbass Hands-Free)
+    {0.0.0.00000000}.{79655809-50bd-402c-a2ae-d96f8a3404e6}
+[10] UNPLUGGED | Headphones (Noise Buds VS404)
+    {0.0.0.00000000}.{7e3ea124-b575-452e-b54f-75f9335875a5}
+[11] NOT_PRESENT | DigitalOutput (NVIDIA High Definition Audio)
+    {0.0.0.00000000}.{8112482e-0f59-4a45-9bdd-71e479068eb4}
+[12] NOT_PRESENT | Headset (Airdopes 141 Hands-Free)
+    {0.0.0.00000000}.{94ae71f4-1bf6-4862-b2fc-2e48914c9d1a}
+[13] UNPLUGGED | Headphone (Realtek(R) Audio)
+    {0.0.0.00000000}.{9fdd4e7f-2daf-49e8-b3e8-7ef84a194405}
+[14] ACTIVE | Speaker (Realtek(R) Audio)
+    {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+[15] UNPLUGGED | Headphones (JBL TUNE120TWS)
+    {0.0.0.00000000}.{a0dacea6-f208-41bc-b0c1-9710418b76f6}
+[16] UNPLUGGED | Headphones (2- Boult Audio Airbass)
+    {0.0.0.00000000}.{ac6fdafe-f911-48c0-9f55-178432cf4a5d}
+[17] UNPLUGGED | Headphones (OnePlus Buds 4)
+    {0.0.0.00000000}.{b27d0b08-771b-4a7d-afee-facec03623ef}
+[18] NOT_PRESENT | NVIDIA Output (NVIDIA High Definition Audio)
+    {0.0.0.00000000}.{b90ae19f-1adb-478c-9690-11637c5f78f5}
+[19] NOT_PRESENT | Optoma XGA (NVIDIA High Definition Audio)
+    {0.0.0.00000000}.{c5500bc3-75a5-46c2-87af-01b68356e10b}
+[20] NOT_PRESENT | Headset (Velocity S1 Hands-Free)
+    {0.0.0.00000000}.{ccba5cd0-29d7-49b9-9acf-854811569f42}
+[21] UNPLUGGED | Headphones (2- KDM-A1 EverGreen)
+    {0.0.0.00000000}.{d90a4e86-6130-44ee-a072-658a63681f22}
+[22] NOT_PRESENT | Digital Output ()
+    {0.0.0.00000000}.{dcfb2117-caf6-455c-bebd-343621714328}
+[23] NOT_PRESENT | SONY PJ (NVIDIA High Definition Audio)
+    {0.0.0.00000000}.{f2683156-521f-446b-a90d-67ecfa425bac}
+[24] UNPLUGGED | Headphones (BLAUPUNKT BT)
+    {0.0.0.00000000}.{f3449077-29e4-4ef3-8fe5-432eb8a13964}
+READ-ONLY VOLUME Headphones (realme Buds N1): scalar=0.803, muted=False (does not reveal receiver volume)
+READ-ONLY VOLUME Speaker (Realtek(R) Audio): scalar=1.000, muted=False (does not reveal receiver volume)
+DEFAULT Console: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}; HRESULT=0x00000000
+DEFAULT Multimedia: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}; HRESULT=0x00000000
+DEFAULT Communications: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}; HRESULT=0x00000000
+DETAIL Headphones (realme Buds N1) | {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+  Device description: Headphones
+  Enumerator: BTHENUM
+  Interface friendly name: realme Buds N1
+  Device instance ID: unavailable (VT=0)
+  Form factor (1=Speakers, 3=Headphones, 8=HDMI, 9=UnknownDigitalPassthrough): 3
+  Physical speaker mask: unavailable (VT=0)
+  Association: {00000000-0000-0000-0000-000000000000}
+  Mix: 44100 Hz, 2 channels, float32/32; block=8; shared format HRESULT=0x00000000
+  Period HRESULT=0x00000000; default=100000 x100ns; minimum=30000 x100ns
+  Connectors: 1
+  Connector 0: type=2; flow=0; connected=True
+    Connected device: {2}.\\?\bthenum#{0000110b-0000-1000-8000-00805f9b34fb}_localmfg&0002#7&2f2c8363&0&984744bc75f9_c00000000#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\src; HRESULT=0x00000000
+DETAIL Speaker (Realtek(R) Audio) | {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+  Device description: Speaker
+  Enumerator: INTELAUDIO
+  Interface friendly name: Realtek(R) Audio
+  Device instance ID: unavailable (VT=0)
+  Form factor (1=Speakers, 3=Headphones, 8=HDMI, 9=UnknownDigitalPassthrough): 1
+  Physical speaker mask: unavailable (VT=0)
+  Association: {00000000-0000-0000-0000-000000000000}
+  Mix: 48000 Hz, 2 channels, float32/32; block=8; shared format HRESULT=0x00000000
+  Period HRESULT=0x00000000; default=100000 x100ns; minimum=30000 x100ns
+  Connectors: 1
+  Connector 0: type=2; flow=0; connected=True
+    Connected device: {2}.\\?\intelaudio#func_01&ven_10ec&dev_0245&subsys_103c8a4f&rev_1000#5&1cd399ef&0&0001dif_000a&uif_0000#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\rearlineouttoposst; HRESULT=0x00000000

@@ -1,0 +1,9 @@
+  Determining projects to restore...
+  Restored D:\OmniAudio\app\OmniAudio.Desktop.csproj (in 97 ms).
+  OmniAudio.Desktop -> D:\OmniAudio\build\desktop\OmniAudio.Desktop.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:07.96

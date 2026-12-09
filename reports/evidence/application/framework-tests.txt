@@ -1,0 +1,19 @@
+ENDPOINT MANAGER TEST PASS: 23 assertions; immutable snapshots, role/state changes, recovery, callback races/storms, concurrent readers, owner-thread cleanup. Synthetic tests, not hardware evidence.
+LIVE DSP TEST PASS: 17 checks; bounded queues, feedback rejection, resampling/gain, pause/mute/delay and concurrent payload ordering. Synthetic only.
+SELF-TEST PASS: 972990 assertions; selection and stable IDs, timing classification/units, PCM/float encoding, fades, frequency, extensible formats, ABI layout. No hardware exercised.
+OmniAudio Phase 1 | One Source. Multiple Outputs.
+--list
+--play INDEX_OR_ID,INDEX_OR_ID [--seconds 1..10] [--allow-single]
+--interactive [--seconds 1..10]
+--watch [--seconds 1..3600]
+--self-test
+Playback: 440 Hz at -34 dBFS peak. Lower physical volume before listening. Ctrl+C stops.
+No master-volume/default-device changes. API success does not confirm audible output.
+Expected rejection: INPUT ERROR: Unknown option: --unknown
+Expected rejection: INPUT ERROR: Missing endpoint indexes
+Expected rejection: INPUT ERROR: seconds must be 1..10
+Expected rejection: INPUT ERROR: Choose exactly one of --list, --play or --interactive
+Expected rejection: INPUT ERROR: Use --watch [--seconds 1..3600]
+Expected rejection: INPUT ERROR: Use --watch [--seconds 1..3600]
+Expected rejection: INPUT ERROR: Use --watch [--seconds 1..3600]
+TEST PASS: offline signal/selection/format tests and CLI validation. No audio playback attempted.

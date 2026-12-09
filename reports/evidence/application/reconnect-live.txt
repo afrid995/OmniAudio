@@ -1,0 +1,184 @@
+LIVE ROUTE UTC=2026-12-09T04:57:09.0999430Z; duration=90; forwarded gain=0.25; source=default multimedia
+Source remains directly audible. No default/endpoint volume changes. Acoustic synchronization UNMEASURED.
+t=1 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Waiting native=48000 Hz, 2 channels, float32/32 frames=0 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=
+t=2 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=51840 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=
+t=3 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=100320 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=
+t=4 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=148800 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-42.96 error=
+t=5 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=197760 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=131.80 error=
+t=6 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=245760 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-130.58 error=
+t=7 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=293760 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-348.08 error=
+t=8 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=341760 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=351.01 error=
+t=9 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=390720 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=112.69 error=
+t=10 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=438720 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=89.28 error=
+t=11 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=486720 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-30.43 error=
+t=12 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=535200 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=4.95 error=
+t=13 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=583200 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-264.05 error=
+t=14 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=631680 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=303.21 error=
+t=15 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=680640 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-100.86 error=
+t=16 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=729120 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-66.30 error=
+t=17 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=778080 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-8.12 error=
+t=18 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=826080 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=10.13 error=
+t=19 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=874080 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=10.13 error=
+t=20 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=922080 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-32.15 error=
+t=21 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=970560 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=21.58 error=
+t=22 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1018560 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=148.86 error=
+t=23 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1067040 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=68.19 error=
+t=24 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1116000 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-69.86 error=
+t=25 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1164000 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-69.86 error=
+t=26 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1212480 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-36.53 error=
+t=27 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1261440 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-83.16 error=
+t=28 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1309920 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=113.82 error=
+t=29 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1357920 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=113.82 error=
+t=30 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1405920 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-77.29 error=
+t=31 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1454400 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-28.33 error=
+t=32 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1503360 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-128.47 error=
+t=33 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1551840 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=28.78 error=
+t=34 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1600320 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-442.80 error=
+t=35 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1648800 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=440.40 error=
+t=36 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1697280 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-61.02 error=
+t=37 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1745280 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-43.33 error=
+t=38 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1794240 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=181.18 error=
+t=39 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1842720 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-128.42 error=
+t=40 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1891680 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=62.46 error=
+t=41 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1940160 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-123.46 error=
+t=42 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1988160 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=93.18 error=
+t=43 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2036160 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-438.65 error=
+t=44 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2085120 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=288.74 error=
+t=45 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2133600 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=61.59 error=
+t=46 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2182080 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-6.17 error=
+t=47 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2231040 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-33.37 error=
+t=48 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2279520 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=79.57 error=
+t=49 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2327520 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=67.71 error=
+t=50 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2376000 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-118.42 error=
+t=51 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2424960 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=189.91 error=
+t=52 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2472960 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-10.63 error=
+t=53 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2520960 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=42.42 error=
+t=54 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2569440 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-238.71 error=
+t=55 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2617440 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=72.90 error=
+t=56 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2665920 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-364.44 error=
+t=57 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2714400 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=321.74 error=
+t=58 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2763360 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-96.14 error=
+t=59 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2811840 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=191.78 error=
+t=60 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2860800 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-182.94 error=
+t=61 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2909280 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=230.02 error=
+t=62 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=2958240 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-62.83 error=
+t=63 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3006720 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=88.79 error=
+t=64 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3055200 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-297.92 error=
+t=65 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3103680 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=202.40 error=
+t=66 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3152640 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-16.07 error=
+t=67 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3200640 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-87.39 error=
+t=68 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3249600 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-9.80 error=
+t=69 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3298080 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=33.30 error=
+t=70 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3346080 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=85.10 error=
+t=71 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3394080 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-220.95 error=
+t=72 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3442560 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-172.08 error=
+t=73 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3491520 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=268.05 error=
+t=74 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3540000 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=43.83 error=
+t=75 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3588480 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=41.48 error=
+t=76 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3637440 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-107.02 error=
+t=77 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3685920 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=23.63 error=
+t=78 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3734400 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=126.18 error=
+t=79 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3782880 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=80.16 error=
+t=80 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3831360 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-204.03 error=
+t=81 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3879840 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-6.30 error=
+t=82 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3928320 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=199.15 error=
+t=83 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=3977280 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-49.06 error=
+t=84 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=4025760 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=43.19 error=
+t=85 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=4074720 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-146.11 error=
+t=86 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=4123200 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-19.31 error=
+t=87 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=4171200 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=21.66 error=
+t=88 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=4220160 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=8.16 error=
+t=89 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=4268640 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=179.24 error=
+t=90 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=4317120 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-213.09 error=
+API=FAIL; AUDIBILITY=UNCONFIRMED; cleanup checked on disposal
+Exit=3

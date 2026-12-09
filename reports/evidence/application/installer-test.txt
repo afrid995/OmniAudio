@@ -1,0 +1,5 @@
+Install exit=0
+Installed self-test exit=0
+PASS: core regressions; profile roundtrip; invalid profile rejection; worker configuration. UTC=2026-12-09T04:56:17.1274571Z
+Installed launch/close exit=0
+Uninstall test exit=0; remaining=False; registry/shortcuts untouched in test mode

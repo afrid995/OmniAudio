@@ -1,0 +1,16 @@
+LIVE ROUTE UTC=2026-12-09T04:53:31.2521432Z; duration=6; forwarded gain=0.25; source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+Source remains directly audible. No default/endpoint volume changes. Acoustic synchronization UNMEASURED.
+t=1 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=26880 nonzero=46924 peak=0.0200 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Waiting native=48000 Hz, 2 channels, float32/32 frames=0 queue=15840 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=
+t=2 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=74880 nonzero=142923 peak=0.0200 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=50400 queue=3857 dropped=0 starved=0 correctionPpm=-7.62 clockPpm=0.00 error=
+t=3 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=122880 nonzero=238923 peak=0.0200 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=98400 queue=3857 dropped=0 starved=0 correctionPpm=-11.46 clockPpm=0.00 error=
+t=4 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=170880 nonzero=334923 peak=0.0200 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=146400 queue=3858 dropped=0 starved=0 correctionPpm=-14.68 clockPpm=-168.31 error=
+t=5 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=218880 nonzero=430922 peak=0.0200 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=194400 queue=3858 dropped=0 starved=0 correctionPpm=-15.68 clockPpm=3.73 error=
+t=6 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=266880 nonzero=526922 peak=0.0200 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=242400 queue=3859 dropped=0 starved=0 correctionPpm=-15.05 clockPpm=194.15 error=
+API=PASS; AUDIBILITY=UNCONFIRMED; cleanup checked on disposal
+Route exit=0; source PID=14880

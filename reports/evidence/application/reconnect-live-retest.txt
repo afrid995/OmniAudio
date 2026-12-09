@@ -1,0 +1,601 @@
+LIVE ROUTE UTC=2026-12-09T04:58:54.5996177Z; duration=300; forwarded gain=0.25; source=default multimedia
+Source remains directly audible. No default/endpoint volume changes. Acoustic synchronization UNMEASURED.
+t=1 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Waiting native=48000 Hz, 2 channels, float32/32 frames=0 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=
+t=2 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=49440 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=
+t=3 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=98400 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=
+t=4 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=146880 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=44.45 error=
+t=5 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=195840 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-58.06 error=
+t=6 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=244320 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-37.13 error=
+t=7 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=292800 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=47.66 error=
+t=8 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=340800 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-9.10 error=
+t=9 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=389280 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-100.95 error=
+t=10 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=438240 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=129.10 error=
+t=11 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=486720 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=3.93 error=
+t=12 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=535680 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=54.70 error=
+t=13 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=584160 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-36.16 error=
+t=14 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=632160 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=40.83 error=
+t=15 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=680160 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=40.83 error=
+t=16 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=728640 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-69.13 error=
+t=17 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=776640 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-69.13 error=
+t=18 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=825600 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=2.17 error=
+t=19 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=874080 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=47.99 error=
+t=20 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=0 nonzero=0 peak=0.0000 discontinuities=0 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=922560 queue=0 dropped=0 starved=0 correctionPpm=0.00 clockPpm=-20.77 error=
+t=21 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=21600 nonzero=39294 peak=0.0074 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=971040 queue=3377 dropped=0 starved=0 correctionPpm=-7.26 clockPpm=78.43 error=
+t=22 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=70080 nonzero=136254 peak=0.0077 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1019520 queue=3377 dropped=0 starved=0 correctionPpm=-21.08 clockPpm=-52.63 error=
+t=23 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=119040 nonzero=234174 peak=0.0083 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1068000 queue=3858 dropped=0 starved=0 correctionPpm=-26.06 clockPpm=-44.32 error=
+t=24 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=167040 nonzero=330174 peak=0.0318 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1116000 queue=3860 dropped=0 starved=0 correctionPpm=-27.79 clockPpm=148.75 error=
+t=25 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=215520 nonzero=427134 peak=0.0631 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1164480 queue=3861 dropped=0 starved=0 correctionPpm=-28.38 clockPpm=-73.79 error=
+t=26 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=264000 nonzero=524094 peak=0.0715 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1212960 queue=3863 dropped=0 starved=0 correctionPpm=-28.54 clockPpm=-122.13 error=
+t=27 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=312480 nonzero=621054 peak=0.0275 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1261920 queue=3384 dropped=0 starved=0 correctionPpm=-28.54 clockPpm=216.03 error=
+t=28 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=361440 nonzero=718974 peak=0.0532 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1310400 queue=3865 dropped=0 starved=0 correctionPpm=-28.49 clockPpm=-24.30 error=
+t=29 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=409920 nonzero=815934 peak=0.0355 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1358880 queue=3867 dropped=0 starved=0 correctionPpm=-28.41 clockPpm=-30.30 error=
+t=30 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=458400 nonzero=912894 peak=0.1895 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1407840 queue=3388 dropped=0 starved=0 correctionPpm=-28.33 clockPpm=-44.90 error=
+t=31 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=507360 nonzero=1010814 peak=0.3610 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1456320 queue=3869 dropped=0 starved=0 correctionPpm=-28.25 clockPpm=-100.80 error=
+t=32 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=555360 nonzero=1106814 peak=0.2886 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1504800 queue=3391 dropped=0 starved=0 correctionPpm=-28.16 clockPpm=124.11 error=
+t=33 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=604320 nonzero=1204734 peak=0.3449 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1553280 queue=3872 dropped=0 starved=0 correctionPpm=-28.07 clockPpm=-94.34 error=
+t=34 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=645120 nonzero=1286334 peak=0.1255 discontinuities=3 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1602240 queue=0 dropped=0 starved=462 correctionPpm=-38.55 clockPpm=22.54 error=
+t=35 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=645120 nonzero=1286334 peak=0.1255 discontinuities=3 error=
+t=36 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=668640 nonzero=1333374 peak=0.8404 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=23520 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=37 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=717600 nonzero=1431294 peak=0.7432 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=72480 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=38 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=766080 nonzero=1528254 peak=0.4677 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=120960 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=39 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=814560 nonzero=1625214 peak=0.8435 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=25440 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=40 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=863520 nonzero=1723134 peak=0.7355 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=74400 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=41 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=912000 nonzero=1820094 peak=0.5634 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=122880 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=42 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=960000 nonzero=1916094 peak=0.8874 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=170880 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=43 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=1008960 nonzero=2014014 peak=0.3587 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=219840 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=44 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=1057440 nonzero=2110973 peak=0.6842 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=268320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=45 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=1106400 nonzero=2208893 peak=0.6182 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=317280 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=46 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=1154880 nonzero=2305853 peak=0.6869 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=365760 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=47 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=1203360 nonzero=2402813 peak=0.7358 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=414240 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=48 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=1251360 nonzero=2498813 peak=0.7587 discontinuities=4 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=462240 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=49 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=1258080 nonzero=2512253 peak=0.3698 discontinuities=4 error=
+t=50 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1293600 nonzero=2583293 peak=0.0743 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=23040 queue=4336 dropped=0 starved=0 correctionPpm=0.32 clockPpm=0.00 error=
+t=51 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1342080 nonzero=2680253 peak=0.0718 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=71520 queue=4336 dropped=0 starved=0 correctionPpm=0.75 clockPpm=0.00 error=
+t=52 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1390560 nonzero=2777213 peak=0.1560 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=120480 queue=3856 dropped=0 starved=0 correctionPpm=0.91 clockPpm=-234.67 error=
+t=53 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1439040 nonzero=2874173 peak=0.0649 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=168960 queue=3856 dropped=0 starved=0 correctionPpm=0.97 clockPpm=18.22 error=
+t=54 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1488000 nonzero=2972093 peak=0.2047 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=217440 queue=4336 dropped=0 starved=0 correctionPpm=0.99 clockPpm=177.66 error=
+t=55 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1536480 nonzero=3069053 peak=0.0431 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=265920 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=-8.83 error=
+t=56 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1584960 nonzero=3166013 peak=0.0718 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=314400 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=11.52 error=
+t=57 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1633920 nonzero=3263933 peak=0.1818 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=363360 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=15.78 error=
+t=58 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1682400 nonzero=3360893 peak=0.1545 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=411840 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=-177.11 error=
+t=59 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1730880 nonzero=3457853 peak=0.0514 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=460320 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=158.64 error=
+t=60 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1779360 nonzero=3554813 peak=0.0758 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=508800 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=35.50 error=
+t=61 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1827840 nonzero=3651773 peak=0.0543 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=557280 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=-102.60 error=
+t=62 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1876800 nonzero=3749693 peak=0.1627 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=606240 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=66.99 error=
+t=63 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1925280 nonzero=3846653 peak=0.0483 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=654720 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=30.24 error=
+t=64 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=1973760 nonzero=3943613 peak=0.0214 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=703200 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=-226.05 error=
+t=65 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2022720 nonzero=4041533 peak=0.0138 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=752160 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=94.07 error=
+t=66 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2071200 nonzero=4138493 peak=0.0517 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=800640 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=-27.52 error=
+t=67 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2119200 nonzero=4234493 peak=0.1301 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=848640 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=121.82 error=
+t=68 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2167680 nonzero=4331453 peak=0.0702 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=897120 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=15.08 error=
+t=69 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2216640 nonzero=4429373 peak=0.0523 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=946080 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=-61.63 error=
+t=70 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2265120 nonzero=4526333 peak=0.0600 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=994560 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=-573.98 error=
+t=71 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2313120 nonzero=4622333 peak=0.1663 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1042560 queue=4336 dropped=0 starved=0 correctionPpm=1.00 clockPpm=630.73 error=
+t=72 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2361600 nonzero=4719293 peak=0.0639 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1091040 queue=4335 dropped=0 starved=0 correctionPpm=0.97 clockPpm=-26.20 error=
+t=73 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2409600 nonzero=4815293 peak=0.0694 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1139040 queue=4335 dropped=0 starved=0 correctionPpm=0.95 clockPpm=-28.40 error=
+t=74 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2458560 nonzero=4913213 peak=0.0515 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1188000 queue=4335 dropped=0 starved=0 correctionPpm=0.94 clockPpm=-118.98 error=
+t=75 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2507040 nonzero=5010173 peak=0.1058 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1236480 queue=4335 dropped=0 starved=0 correctionPpm=0.94 clockPpm=56.14 error=
+t=76 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2555040 nonzero=5106173 peak=0.0831 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1284480 queue=4335 dropped=0 starved=0 correctionPpm=0.94 clockPpm=-400.36 error=
+t=77 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2604000 nonzero=5204093 peak=0.0607 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1333440 queue=4335 dropped=0 starved=0 correctionPpm=0.94 clockPpm=-4.00 error=
+t=78 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2652480 nonzero=5301053 peak=0.0536 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1382400 queue=3855 dropped=0 starved=0 correctionPpm=0.94 clockPpm=-3.00 error=
+t=79 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2700960 nonzero=5398013 peak=0.2134 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1430400 queue=4335 dropped=0 starved=0 correctionPpm=0.94 clockPpm=55.22 error=
+t=80 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2749440 nonzero=5494973 peak=0.2161 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1478880 queue=4335 dropped=0 starved=0 correctionPpm=1.11 clockPpm=-51.30 error=
+t=81 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2798400 nonzero=5592893 peak=0.1803 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1527840 queue=4335 dropped=0 starved=0 correctionPpm=1.00 clockPpm=338.83 error=
+t=82 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2846880 nonzero=5689853 peak=0.2555 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1576320 queue=4335 dropped=0 starved=0 correctionPpm=1.23 clockPpm=-38.86 error=
+t=83 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2895360 nonzero=5786813 peak=0.1588 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1625280 queue=3855 dropped=0 starved=0 correctionPpm=1.30 clockPpm=89.38 error=
+t=84 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2944320 nonzero=5884733 peak=0.1268 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1673760 queue=4335 dropped=0 starved=0 correctionPpm=1.07 clockPpm=-357.15 error=
+t=85 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=2992800 nonzero=5981693 peak=0.1477 discontinuities=5 error=
+OUTPUT {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Rendering native=48000 Hz, 2 channels, float32/32 frames=1722240 queue=4335 dropped=0 starved=0 correctionPpm=0.98 clockPpm=348.66 error=
+t=86 source={0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Capturing captured=3017760 nonzero=6028861 peak=0.0000 discontinuities=5 error=
+t=87 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3029280 nonzero=6051901 peak=0.6738 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=11520 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=88 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3077280 nonzero=6147901 peak=0.6525 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=59520 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=89 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3126240 nonzero=6245820 peak=0.9386 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=108480 dropped=0 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=90 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3174720 nonzero=6342779 peak=0.6129 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=12960 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=91 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3222720 nonzero=6438778 peak=0.9854 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=60960 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=92 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3271200 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=109440 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=93 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3319680 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=157920 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=94 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3367680 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=205920 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=95 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3416160 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=254400 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=96 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3464640 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=302880 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=97 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3512640 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=350880 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=98 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3561120 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=399360 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=99 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3609120 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=447360 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=100 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3657600 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=495840 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=101 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3706560 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=544800 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=102 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=103 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=104 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=105 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=106 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=107 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=108 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=109 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=110 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=111 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=112 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=113 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=114 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=115 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=116 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=117 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=118 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=119 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=120 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=121 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=122 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=123 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=124 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=125 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=126 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=127 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=128 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=129 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=130 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=131 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=132 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=133 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=134 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=135 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=136 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=137 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=138 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=139 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=140 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=141 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=142 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=143 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=144 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=145 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=146 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=147 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=148 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=149 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=150 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=151 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=152 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=153 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=154 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=155 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=156 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=157 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=158 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=159 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=160 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=161 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=162 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=163 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=164 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=165 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=166 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=167 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=168 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=169 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=170 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=171 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=172 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=173 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=174 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=175 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=176 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=177 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=178 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=179 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=180 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=181 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=182 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=183 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=184 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=185 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=186 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=187 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=188 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=189 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=190 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=191 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=192 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=193 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=194 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=195 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=196 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=197 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=198 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=199 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=200 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=201 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=202 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=203 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=204 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=205 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=206 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=207 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=208 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=209 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=210 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=211 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=212 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=213 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=214 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=215 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=216 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=217 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=218 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=219 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=220 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=221 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=222 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=223 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=224 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=225 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=226 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=227 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=228 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=229 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=230 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=231 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=232 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=233 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=234 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=235 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=236 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=237 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=238 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=239 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=240 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=241 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=242 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=243 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=244 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=245 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=246 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=247 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=248 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=249 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=250 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=251 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=252 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=253 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=254 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=255 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=256 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=257 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=258 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=259 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=260 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=261 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=262 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=263 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=264 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=265 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=266 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=267 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=268 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=269 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=270 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=271 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=272 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=273 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=274 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=275 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=276 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=277 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=278 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=279 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=280 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=281 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=282 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=283 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=284 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=285 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=286 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=287 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=288 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=289 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=290 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=291 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=292 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=293 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=294 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=295 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=296 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=297 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=298 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=299 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+t=300 source={0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} state=Capturing captured=3754080 nonzero=6519565 peak=0.0000 discontinuities=6 error=
+OUTPUT {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} state=Recovering native= frames=0 queue=144000 dropped=592320 starved=0 correctionPpm=0.00 clockPpm=0.00 error=Selected endpoint is not active
+API=FAIL; AUDIBILITY=UNCONFIRMED; cleanup checked on disposal
+Exit=3

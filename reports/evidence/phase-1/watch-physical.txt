@@ -1,0 +1,201 @@
+WATCH active for 180s. Read-only notifications; no playback or settings changes. Ctrl+C stops.
+SNAPSHOT version=1; observed UTC=2026-12-08T12:27:15.1520375Z; stale=False; endpoints=25
+  INITIAL UNPLUGGED | Headphones (KDM-A1 EverGreen) | {0.0.0.00000000}.{02e84fcd-9f86-4fbb-95a9-76dabd35d73b} | adapter=KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+  INITIAL NOT_PRESENT | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+  INITIAL ACTIVE | Headphones (realme Buds N1) | {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} | adapter=realme Buds N1; enumerator=BTHENUM; form=3
+  INITIAL UNPLUGGED | Headphones (Ashraf's Buds ) | {0.0.0.00000000}.{2bfc9ef1-fb53-4f4a-a195-fcd437eb54c4} | adapter=Ashraf's Buds ; enumerator=BTHENUM; form=3
+  INITIAL UNPLUGGED | Speakers (realme Pocket Speaker) | {0.0.0.00000000}.{2c74a81e-3eeb-443b-97e4-b500cca1f0f7} | adapter=realme Pocket Speaker; enumerator=BTHENUM; form=1
+  INITIAL NOT_PRESENT | Headset (Boult Audio Airbass Hands-Free) | {0.0.0.00000000}.{4fed4ec0-681a-4a40-b90e-0338971b2a7b} | adapter=Boult Audio Airbass Hands-Free; enumerator=INTELAUDIO; form=5
+  INITIAL NOT_PRESENT | Headset (KDM-A1 EverGreen Hands-Free) | {0.0.0.00000000}.{56ed4651-f242-4af8-b390-f24930c72a74} | adapter=KDM-A1 EverGreen Hands-Free; enumerator=INTELAUDIO; form=5
+  INITIAL UNPLUGGED | Headphones (Redmi Buds 4 Active) | {0.0.0.00000000}.{6cbc6bf6-ecc7-43d6-9b75-fad31e95ffb4} | adapter=Redmi Buds 4 Active; enumerator=BTHENUM; form=3
+  INITIAL NOT_PRESENT | Headset (Redmi Buds 4 Active Hands-Free) | {0.0.0.00000000}.{731716b5-76ef-4c78-a769-731d06c66e54} | adapter=Redmi Buds 4 Active Hands-Free; enumerator=INTELAUDIO; form=5
+  INITIAL NOT_PRESENT | Headset (Boult Audio Airbass Hands-Free) | {0.0.0.00000000}.{79655809-50bd-402c-a2ae-d96f8a3404e6} | adapter=Boult Audio Airbass Hands-Free; enumerator=INTELAUDIO; form=5
+  INITIAL UNPLUGGED | Headphones (Noise Buds VS404) | {0.0.0.00000000}.{7e3ea124-b575-452e-b54f-75f9335875a5} | adapter=Noise Buds VS404; enumerator=BTHENUM; form=3
+  INITIAL NOT_PRESENT | DigitalOutput (NVIDIA High Definition Audio) | {0.0.0.00000000}.{8112482e-0f59-4a45-9bdd-71e479068eb4} | adapter=NVIDIA High Definition Audio; enumerator=HDAUDIO; form=9
+  INITIAL NOT_PRESENT | Headset (Airdopes 141 Hands-Free) | {0.0.0.00000000}.{94ae71f4-1bf6-4862-b2fc-2e48914c9d1a} | adapter=Airdopes 141 Hands-Free; enumerator=INTELAUDIO; form=5
+  INITIAL UNPLUGGED | Headphone (Realtek(R) Audio) | {0.0.0.00000000}.{9fdd4e7f-2daf-49e8-b3e8-7ef84a194405} | adapter=Realtek(R) Audio; enumerator=INTELAUDIO; form=3
+  INITIAL ACTIVE | Speaker (Realtek(R) Audio) | {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68} | adapter=Realtek(R) Audio; enumerator=INTELAUDIO; form=1
+  INITIAL UNPLUGGED | Headphones (JBL TUNE120TWS) | {0.0.0.00000000}.{a0dacea6-f208-41bc-b0c1-9710418b76f6} | adapter=JBL TUNE120TWS; enumerator=BTHENUM; form=3
+  INITIAL UNPLUGGED | Headphones (2- Boult Audio Airbass) | {0.0.0.00000000}.{ac6fdafe-f911-48c0-9f55-178432cf4a5d} | adapter=2- Boult Audio Airbass; enumerator=BTHENUM; form=3
+  INITIAL UNPLUGGED | Headphones (OnePlus Buds 4) | {0.0.0.00000000}.{b27d0b08-771b-4a7d-afee-facec03623ef} | adapter=OnePlus Buds 4; enumerator=BTHENUM; form=3
+  INITIAL NOT_PRESENT | NVIDIA Output (NVIDIA High Definition Audio) | {0.0.0.00000000}.{b90ae19f-1adb-478c-9690-11637c5f78f5} | adapter=NVIDIA High Definition Audio; enumerator=HDAUDIO; form=9
+  INITIAL NOT_PRESENT | Optoma XGA (NVIDIA High Definition Audio) | {0.0.0.00000000}.{c5500bc3-75a5-46c2-87af-01b68356e10b} | adapter=NVIDIA High Definition Audio; enumerator=HDAUDIO; form=9
+  INITIAL NOT_PRESENT | Headset (Velocity S1 Hands-Free) | {0.0.0.00000000}.{ccba5cd0-29d7-49b9-9acf-854811569f42} | adapter=Velocity S1 Hands-Free; enumerator=INTELAUDIO; form=5
+  INITIAL UNPLUGGED | Headphones (2- KDM-A1 EverGreen) | {0.0.0.00000000}.{d90a4e86-6130-44ee-a072-658a63681f22} | adapter=2- KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+  INITIAL NOT_PRESENT | Digital Output () | {0.0.0.00000000}.{dcfb2117-caf6-455c-bebd-343621714328} | adapter=; enumerator=AudioEndpointPlugin; form=9
+  INITIAL NOT_PRESENT | SONY PJ (NVIDIA High Definition Audio) | {0.0.0.00000000}.{f2683156-521f-446b-a90d-67ecfa425bac} | adapter=NVIDIA High Definition Audio; enumerator=HDAUDIO; form=9
+  INITIAL UNPLUGGED | Headphones (BLAUPUNKT BT) | {0.0.0.00000000}.{f3449077-29e4-4ef3-8fe5-432eb8a13964} | adapter=BLAUPUNKT BT; enumerator=BTHENUM; form=3
+  DEFAULT Console: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+  DEFAULT Multimedia: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+  DEFAULT Communications: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+SNAPSHOT version=2; observed UTC=2026-12-08T12:27:45.7608484Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=3; observed UTC=2026-12-08T12:27:45.7850524Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=4; observed UTC=2026-12-08T12:27:46.5039065Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (realme Buds N1) | {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} | adapter=realme Buds N1; enumerator=BTHENUM; form=3
+  DEFAULT Console: {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+  DEFAULT Multimedia: {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+  DEFAULT Communications: {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+SNAPSHOT version=5; observed UTC=2026-12-08T12:27:47.0510542Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (OnePlus Buds 4) | {0.0.0.00000000}.{b27d0b08-771b-4a7d-afee-facec03623ef} | adapter=OnePlus Buds 4; enumerator=BTHENUM; form=3
+SNAPSHOT version=7; observed UTC=2026-12-08T12:27:47.1923872Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (Ashraf's Buds ) | {0.0.0.00000000}.{2bfc9ef1-fb53-4f4a-a195-fcd437eb54c4} | adapter=Ashraf's Buds ; enumerator=BTHENUM; form=3
+  CHANGED NOT_PRESENT | Speakers (realme Pocket Speaker) | {0.0.0.00000000}.{2c74a81e-3eeb-443b-97e4-b500cca1f0f7} | adapter=realme Pocket Speaker; enumerator=BTHENUM; form=1
+SNAPSHOT version=8; observed UTC=2026-12-08T12:27:47.2833681Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (BLAUPUNKT BT) | {0.0.0.00000000}.{f3449077-29e4-4ef3-8fe5-432eb8a13964} | adapter=BLAUPUNKT BT; enumerator=BTHENUM; form=3
+SNAPSHOT version=10; observed UTC=2026-12-08T12:27:47.4049545Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (KDM-A1 EverGreen) | {0.0.0.00000000}.{02e84fcd-9f86-4fbb-95a9-76dabd35d73b} | adapter=KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+  CHANGED NOT_PRESENT | Headphones (2- KDM-A1 EverGreen) | {0.0.0.00000000}.{d90a4e86-6130-44ee-a072-658a63681f22} | adapter=2- KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+SNAPSHOT version=11; observed UTC=2026-12-08T12:27:47.4870732Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (Redmi Buds 4 Active) | {0.0.0.00000000}.{6cbc6bf6-ecc7-43d6-9b75-fad31e95ffb4} | adapter=Redmi Buds 4 Active; enumerator=BTHENUM; form=3
+SNAPSHOT version=12; observed UTC=2026-12-08T12:27:47.5974086Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (Noise Buds VS404) | {0.0.0.00000000}.{7e3ea124-b575-452e-b54f-75f9335875a5} | adapter=Noise Buds VS404; enumerator=BTHENUM; form=3
+SNAPSHOT version=13; observed UTC=2026-12-08T12:27:47.6769201Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (2- Boult Audio Airbass) | {0.0.0.00000000}.{ac6fdafe-f911-48c0-9f55-178432cf4a5d} | adapter=2- Boult Audio Airbass; enumerator=BTHENUM; form=3
+SNAPSHOT version=14; observed UTC=2026-12-08T12:27:47.7863619Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (JBL TUNE120TWS) | {0.0.0.00000000}.{a0dacea6-f208-41bc-b0c1-9710418b76f6} | adapter=JBL TUNE120TWS; enumerator=BTHENUM; form=3
+SNAPSHOT version=15; observed UTC=2026-12-08T12:28:04.5023035Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (OnePlus Buds 4) | {0.0.0.00000000}.{b27d0b08-771b-4a7d-afee-facec03623ef} | adapter=OnePlus Buds 4; enumerator=BTHENUM; form=3
+SNAPSHOT version=16; observed UTC=2026-12-08T12:28:04.9392396Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Speakers (realme Pocket Speaker) | {0.0.0.00000000}.{2c74a81e-3eeb-443b-97e4-b500cca1f0f7} | adapter=realme Pocket Speaker; enumerator=BTHENUM; form=1
+SNAPSHOT version=18; observed UTC=2026-12-08T12:28:05.0630066Z; stale=False; endpoints=25
+SNAPSHOT version=20; observed UTC=2026-12-08T12:28:05.4098711Z; stale=False; endpoints=25
+SNAPSHOT version=21; observed UTC=2026-12-08T12:28:05.7505498Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (Ashraf's Buds ) | {0.0.0.00000000}.{2bfc9ef1-fb53-4f4a-a195-fcd437eb54c4} | adapter=Ashraf's Buds ; enumerator=BTHENUM; form=3
+SNAPSHOT version=22; observed UTC=2026-12-08T12:28:06.0811623Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (BLAUPUNKT BT) | {0.0.0.00000000}.{f3449077-29e4-4ef3-8fe5-432eb8a13964} | adapter=BLAUPUNKT BT; enumerator=BTHENUM; form=3
+SNAPSHOT version=23; observed UTC=2026-12-08T12:28:06.4101386Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (2- KDM-A1 EverGreen) | {0.0.0.00000000}.{d90a4e86-6130-44ee-a072-658a63681f22} | adapter=2- KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+SNAPSHOT version=24; observed UTC=2026-12-08T12:28:06.5252688Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (KDM-A1 EverGreen) | {0.0.0.00000000}.{02e84fcd-9f86-4fbb-95a9-76dabd35d73b} | adapter=KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+SNAPSHOT version=25; observed UTC=2026-12-08T12:28:06.8592470Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset (KDM-A1 EverGreen Hands-Free) | {0.0.0.00000000}.{56ed4651-f242-4af8-b390-f24930c72a74} | adapter=KDM-A1 EverGreen Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=26; observed UTC=2026-12-08T12:28:06.9534075Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset (KDM-A1 EverGreen Hands-Free) | {0.0.0.00000000}.{56ed4651-f242-4af8-b390-f24930c72a74} | adapter=KDM-A1 EverGreen Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=27; observed UTC=2026-12-08T12:28:07.1279760Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (Redmi Buds 4 Active) | {0.0.0.00000000}.{6cbc6bf6-ecc7-43d6-9b75-fad31e95ffb4} | adapter=Redmi Buds 4 Active; enumerator=BTHENUM; form=3
+SNAPSHOT version=28; observed UTC=2026-12-08T12:28:07.2471296Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (Noise Buds VS404) | {0.0.0.00000000}.{7e3ea124-b575-452e-b54f-75f9335875a5} | adapter=Noise Buds VS404; enumerator=BTHENUM; form=3
+SNAPSHOT version=30; observed UTC=2026-12-08T12:28:07.3802334Z; stale=False; endpoints=25
+SNAPSHOT version=31; observed UTC=2026-12-08T12:28:07.9510386Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (realme Buds N1) | {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} | adapter=realme Buds N1; enumerator=BTHENUM; form=3
+SNAPSHOT version=33; observed UTC=2026-12-08T12:28:08.0684919Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (JBL TUNE120TWS) | {0.0.0.00000000}.{a0dacea6-f208-41bc-b0c1-9710418b76f6} | adapter=JBL TUNE120TWS; enumerator=BTHENUM; form=3
+  CHANGED UNPLUGGED | Headphones (2- Boult Audio Airbass) | {0.0.0.00000000}.{ac6fdafe-f911-48c0-9f55-178432cf4a5d} | adapter=2- Boult Audio Airbass; enumerator=BTHENUM; form=3
+SNAPSHOT version=35; observed UTC=2026-12-08T12:28:08.4871952Z; stale=False; endpoints=25
+SNAPSHOT version=36; observed UTC=2026-12-08T12:28:09.3961731Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=37; observed UTC=2026-12-08T12:28:09.5070997Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=38; observed UTC=2026-12-08T12:28:09.9273674Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset (Boult Audio Airbass Hands-Free) | {0.0.0.00000000}.{4fed4ec0-681a-4a40-b90e-0338971b2a7b} | adapter=Boult Audio Airbass Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=39; observed UTC=2026-12-08T12:28:10.0179123Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset (Boult Audio Airbass Hands-Free) | {0.0.0.00000000}.{4fed4ec0-681a-4a40-b90e-0338971b2a7b} | adapter=Boult Audio Airbass Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=41; observed UTC=2026-12-08T12:28:10.2831301Z; stale=False; endpoints=25
+SNAPSHOT version=42; observed UTC=2026-12-08T12:28:10.5015934Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset (Redmi Buds 4 Active Hands-Free) | {0.0.0.00000000}.{731716b5-76ef-4c78-a769-731d06c66e54} | adapter=Redmi Buds 4 Active Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=43; observed UTC=2026-12-08T12:28:10.5871016Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset (Redmi Buds 4 Active Hands-Free) | {0.0.0.00000000}.{731716b5-76ef-4c78-a769-731d06c66e54} | adapter=Redmi Buds 4 Active Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=44; observed UTC=2026-12-08T12:28:11.7056215Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | DigitalOutput (NVIDIA High Definition Audio) | {0.0.0.00000000}.{8112482e-0f59-4a45-9bdd-71e479068eb4} | adapter=NVIDIA High Definition Audio; enumerator=HDAUDIO; form=9
+SNAPSHOT version=45; observed UTC=2026-12-08T12:28:11.8176204Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | DigitalOutput (NVIDIA High Definition Audio) | {0.0.0.00000000}.{8112482e-0f59-4a45-9bdd-71e479068eb4} | adapter=NVIDIA High Definition Audio; enumerator=HDAUDIO; form=9
+SNAPSHOT version=46; observed UTC=2026-12-08T12:28:12.2392272Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset (Velocity S1 Hands-Free) | {0.0.0.00000000}.{ccba5cd0-29d7-49b9-9acf-854811569f42} | adapter=Velocity S1 Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=47; observed UTC=2026-12-08T12:28:12.3468818Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset (Velocity S1 Hands-Free) | {0.0.0.00000000}.{ccba5cd0-29d7-49b9-9acf-854811569f42} | adapter=Velocity S1 Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=49; observed UTC=2026-12-08T12:28:12.8576009Z; stale=False; endpoints=25
+SNAPSHOT version=50; observed UTC=2026-12-08T12:28:13.1404967Z; stale=False; endpoints=25
+  CHANGED ACTIVE | Headphones (realme Buds N1) | {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} | adapter=realme Buds N1; enumerator=BTHENUM; form=3
+  DEFAULT Console: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+  DEFAULT Multimedia: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+  DEFAULT Communications: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+SNAPSHOT version=51; observed UTC=2026-12-08T12:29:44.6018310Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=52; observed UTC=2026-12-08T12:29:44.6958774Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=53; observed UTC=2026-12-08T12:29:45.0061063Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (realme Buds N1) | {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} | adapter=realme Buds N1; enumerator=BTHENUM; form=3
+  DEFAULT Console: {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+  DEFAULT Multimedia: {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+  DEFAULT Communications: {0.0.0.00000000}.{a022b902-7ab5-430d-acfe-1617ddd97e68}
+SNAPSHOT version=54; observed UTC=2026-12-08T12:29:45.5202760Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (OnePlus Buds 4) | {0.0.0.00000000}.{b27d0b08-771b-4a7d-afee-facec03623ef} | adapter=OnePlus Buds 4; enumerator=BTHENUM; form=3
+SNAPSHOT version=55; observed UTC=2026-12-08T12:29:45.6098530Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Speakers (realme Pocket Speaker) | {0.0.0.00000000}.{2c74a81e-3eeb-443b-97e4-b500cca1f0f7} | adapter=realme Pocket Speaker; enumerator=BTHENUM; form=1
+SNAPSHOT version=56; observed UTC=2026-12-08T12:29:45.6900099Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (Ashraf's Buds ) | {0.0.0.00000000}.{2bfc9ef1-fb53-4f4a-a195-fcd437eb54c4} | adapter=Ashraf's Buds ; enumerator=BTHENUM; form=3
+SNAPSHOT version=58; observed UTC=2026-12-08T12:29:45.8505263Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (2- KDM-A1 EverGreen) | {0.0.0.00000000}.{d90a4e86-6130-44ee-a072-658a63681f22} | adapter=2- KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+  CHANGED NOT_PRESENT | Headphones (BLAUPUNKT BT) | {0.0.0.00000000}.{f3449077-29e4-4ef3-8fe5-432eb8a13964} | adapter=BLAUPUNKT BT; enumerator=BTHENUM; form=3
+SNAPSHOT version=59; observed UTC=2026-12-08T12:29:45.9057963Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (KDM-A1 EverGreen) | {0.0.0.00000000}.{02e84fcd-9f86-4fbb-95a9-76dabd35d73b} | adapter=KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+SNAPSHOT version=60; observed UTC=2026-12-08T12:29:46.0136752Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (Redmi Buds 4 Active) | {0.0.0.00000000}.{6cbc6bf6-ecc7-43d6-9b75-fad31e95ffb4} | adapter=Redmi Buds 4 Active; enumerator=BTHENUM; form=3
+SNAPSHOT version=62; observed UTC=2026-12-08T12:29:46.1722201Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (Noise Buds VS404) | {0.0.0.00000000}.{7e3ea124-b575-452e-b54f-75f9335875a5} | adapter=Noise Buds VS404; enumerator=BTHENUM; form=3
+  CHANGED NOT_PRESENT | Headphones (2- Boult Audio Airbass) | {0.0.0.00000000}.{ac6fdafe-f911-48c0-9f55-178432cf4a5d} | adapter=2- Boult Audio Airbass; enumerator=BTHENUM; form=3
+SNAPSHOT version=63; observed UTC=2026-12-08T12:29:46.2960096Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headphones (JBL TUNE120TWS) | {0.0.0.00000000}.{a0dacea6-f208-41bc-b0c1-9710418b76f6} | adapter=JBL TUNE120TWS; enumerator=BTHENUM; form=3
+SNAPSHOT version=64; observed UTC=2026-12-08T12:29:52.6600663Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (OnePlus Buds 4) | {0.0.0.00000000}.{b27d0b08-771b-4a7d-afee-facec03623ef} | adapter=OnePlus Buds 4; enumerator=BTHENUM; form=3
+SNAPSHOT version=65; observed UTC=2026-12-08T12:29:52.7517206Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Speakers (realme Pocket Speaker) | {0.0.0.00000000}.{2c74a81e-3eeb-443b-97e4-b500cca1f0f7} | adapter=realme Pocket Speaker; enumerator=BTHENUM; form=1
+SNAPSHOT version=66; observed UTC=2026-12-08T12:29:53.1211779Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=67; observed UTC=2026-12-08T12:29:53.2273084Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=68; observed UTC=2026-12-08T12:29:53.4158431Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (Ashraf's Buds ) | {0.0.0.00000000}.{2bfc9ef1-fb53-4f4a-a195-fcd437eb54c4} | adapter=Ashraf's Buds ; enumerator=BTHENUM; form=3
+SNAPSHOT version=70; observed UTC=2026-12-08T12:29:53.5778092Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset (Velocity S1 Hands-Free) | {0.0.0.00000000}.{ccba5cd0-29d7-49b9-9acf-854811569f42} | adapter=Velocity S1 Hands-Free; enumerator=INTELAUDIO; form=5
+  CHANGED UNPLUGGED | Headphones (BLAUPUNKT BT) | {0.0.0.00000000}.{f3449077-29e4-4ef3-8fe5-432eb8a13964} | adapter=BLAUPUNKT BT; enumerator=BTHENUM; form=3
+SNAPSHOT version=71; observed UTC=2026-12-08T12:29:53.6559007Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset (Velocity S1 Hands-Free) | {0.0.0.00000000}.{ccba5cd0-29d7-49b9-9acf-854811569f42} | adapter=Velocity S1 Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=72; observed UTC=2026-12-08T12:29:54.3404035Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (2- KDM-A1 EverGreen) | {0.0.0.00000000}.{d90a4e86-6130-44ee-a072-658a63681f22} | adapter=2- KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+SNAPSHOT version=73; observed UTC=2026-12-08T12:29:54.4458340Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (KDM-A1 EverGreen) | {0.0.0.00000000}.{02e84fcd-9f86-4fbb-95a9-76dabd35d73b} | adapter=KDM-A1 EverGreen; enumerator=BTHENUM; form=3
+SNAPSHOT version=74; observed UTC=2026-12-08T12:29:54.5658051Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (Redmi Buds 4 Active) | {0.0.0.00000000}.{6cbc6bf6-ecc7-43d6-9b75-fad31e95ffb4} | adapter=Redmi Buds 4 Active; enumerator=BTHENUM; form=3
+SNAPSHOT version=75; observed UTC=2026-12-08T12:29:54.6826489Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (Noise Buds VS404) | {0.0.0.00000000}.{7e3ea124-b575-452e-b54f-75f9335875a5} | adapter=Noise Buds VS404; enumerator=BTHENUM; form=3
+SNAPSHOT version=76; observed UTC=2026-12-08T12:29:54.9755803Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset (KDM-A1 EverGreen Hands-Free) | {0.0.0.00000000}.{56ed4651-f242-4af8-b390-f24930c72a74} | adapter=KDM-A1 EverGreen Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=77; observed UTC=2026-12-08T12:29:55.0779658Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset (KDM-A1 EverGreen Hands-Free) | {0.0.0.00000000}.{56ed4651-f242-4af8-b390-f24930c72a74} | adapter=KDM-A1 EverGreen Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=78; observed UTC=2026-12-08T12:29:55.3363561Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset (Redmi Buds 4 Active Hands-Free) | {0.0.0.00000000}.{731716b5-76ef-4c78-a769-731d06c66e54} | adapter=Redmi Buds 4 Active Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=79; observed UTC=2026-12-08T12:29:55.4376589Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset (Redmi Buds 4 Active Hands-Free) | {0.0.0.00000000}.{731716b5-76ef-4c78-a769-731d06c66e54} | adapter=Redmi Buds 4 Active Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=80; observed UTC=2026-12-08T12:29:55.8886886Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (realme Buds N1) | {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} | adapter=realme Buds N1; enumerator=BTHENUM; form=3
+SNAPSHOT version=81; observed UTC=2026-12-08T12:29:55.9658685Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (2- Boult Audio Airbass) | {0.0.0.00000000}.{ac6fdafe-f911-48c0-9f55-178432cf4a5d} | adapter=2- Boult Audio Airbass; enumerator=BTHENUM; form=3
+SNAPSHOT version=82; observed UTC=2026-12-08T12:29:56.0615135Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headphones (JBL TUNE120TWS) | {0.0.0.00000000}.{a0dacea6-f208-41bc-b0c1-9710418b76f6} | adapter=JBL TUNE120TWS; enumerator=BTHENUM; form=3
+SNAPSHOT version=84; observed UTC=2026-12-08T12:29:56.3990674Z; stale=False; endpoints=25
+SNAPSHOT version=85; observed UTC=2026-12-08T12:29:58.9174425Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=86; observed UTC=2026-12-08T12:29:59.0544724Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset Earphone (realme Pocket Speaker Hands-Free) | {0.0.0.00000000}.{0e18cf51-de18-48c2-bdc1-4e915749c3ae} | adapter=realme Pocket Speaker Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=88; observed UTC=2026-12-08T12:29:59.2773219Z; stale=False; endpoints=25
+SNAPSHOT version=89; observed UTC=2026-12-08T12:29:59.3963791Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | Headset (KDM-A1 EverGreen Hands-Free) | {0.0.0.00000000}.{56ed4651-f242-4af8-b390-f24930c72a74} | adapter=KDM-A1 EverGreen Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=90; observed UTC=2026-12-08T12:29:59.5033912Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | Headset (KDM-A1 EverGreen Hands-Free) | {0.0.0.00000000}.{56ed4651-f242-4af8-b390-f24930c72a74} | adapter=KDM-A1 EverGreen Hands-Free; enumerator=INTELAUDIO; form=5
+SNAPSHOT version=92; observed UTC=2026-12-08T12:29:59.6180584Z; stale=False; endpoints=25
+SNAPSHOT version=93; observed UTC=2026-12-08T12:30:00.7269771Z; stale=False; endpoints=25
+  CHANGED UNPLUGGED | DigitalOutput (NVIDIA High Definition Audio) | {0.0.0.00000000}.{8112482e-0f59-4a45-9bdd-71e479068eb4} | adapter=NVIDIA High Definition Audio; enumerator=HDAUDIO; form=9
+SNAPSHOT version=94; observed UTC=2026-12-08T12:30:00.8058696Z; stale=False; endpoints=25
+  CHANGED NOT_PRESENT | DigitalOutput (NVIDIA High Definition Audio) | {0.0.0.00000000}.{8112482e-0f59-4a45-9bdd-71e479068eb4} | adapter=NVIDIA High Definition Audio; enumerator=HDAUDIO; form=9
+SNAPSHOT version=96; observed UTC=2026-12-08T12:30:01.0527430Z; stale=False; endpoints=25
+SNAPSHOT version=98; observed UTC=2026-12-08T12:30:01.5072058Z; stale=False; endpoints=25
+SNAPSHOT version=100; observed UTC=2026-12-08T12:30:01.6040003Z; stale=False; endpoints=25
+  CHANGED ACTIVE | Headphones (realme Buds N1) | {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3} | adapter=realme Buds N1; enumerator=BTHENUM; form=3
+  DEFAULT Console: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+  DEFAULT Multimedia: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+  DEFAULT Communications: {0.0.0.00000000}.{22067d86-dba1-45e8-a72f-e66faeba59e3}
+WATCH STOP callbacks=1155; refreshes=576; cleanup=completed
+Watch exit code: 0

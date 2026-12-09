@@ -1,0 +1,4 @@
+  Determining projects to restore...
+  Restored D:\OmniAudio\app\OmniAudio.Desktop.csproj (in 157 ms).
+  OmniAudio.Desktop -> D:\OmniAudio\app\bin\Release\net10.0-windows\win-x64\OmniAudio.Desktop.dll
+  OmniAudio.Desktop -> D:\OmniAudio\dist\OmniAudio\
