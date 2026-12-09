@@ -19,3 +19,5 @@ foreach ($arguments in @(@('--unknown'), @('--play'), @('--play','0,1','--second
     if ($LASTEXITCODE -ne 2) { throw "Expected input error exit 2; got $LASTEXITCODE" }
 }
 Write-Output 'TEST PASS: offline signal/selection/format tests and CLI validation. No audio playback attempted.'
+$global:LASTEXITCODE = 0
+exit 0
