@@ -27,6 +27,9 @@ namespace OmniAudio
 
         private List<Profile> savedProfiles = new List<Profile>();
         private WorkerBridge bridge;
+        private readonly GlobalHotkeyManager hotkeys = new GlobalHotkeyManager();
+        private MiniPlayerWindow miniPlayer;
+        private AppPreferences currentPrefs = new AppPreferences();
         private EventWaitHandle activateEvent;
         private RegisteredWaitHandle activateWait;
         private long endpointVersion = -1;
@@ -49,13 +52,22 @@ namespace OmniAudio
             InitShortcuts();
             InitTray();
 
-            SourceInitialized += delegate { ThemeManager.Apply(Resources, vm.ThemePreference, this); };
-            Loaded += delegate
+            SourceInitialized += delegate
+            {
+                ThemeManager.Apply(Resources, vm.ThemePreference, this);
+                if (!smoke)
+                {
+                    hotkeys.Attach(new System.Windows.Interop.WindowInteropHelper(this).Handle, OnGlobalHotkey);
+                    ApplyHotkeys();
+                }
+            };
+            Loaded += async delegate
             {
                 tray.Visible = !smoke;
                 timer.Tick += async delegate { await Tick(); };
                 UpdateTimerInterval();
                 timer.Start();
+                if (!smoke && vm.AutoCheckUpdates) await CheckForUpdatesAsync();
             };
             IsVisibleChanged += delegate { UpdateTimerInterval(); };
             StateChanged += delegate { UpdateTimerInterval(); };
@@ -77,9 +89,15 @@ namespace OmniAudio
         {
             try
             {
-                AppPreferences prefs = PreferencesStore.Read(PreferencesStore.FilePath);
-                vm.ThemePreference = prefs.Theme;
-                vm.MinimizeToTrayOnClose = prefs.MinimizeToTrayOnClose;
+                currentPrefs = PreferencesStore.Read(PreferencesStore.FilePath);
+                vm.ThemePreference = currentPrefs.Theme;
+                vm.MinimizeToTrayOnClose = currentPrefs.MinimizeToTrayOnClose;
+                vm.GlobalHotkeysEnabled = currentPrefs.GlobalHotkeysEnabled;
+                vm.AutoCheckUpdates = currentPrefs.AutoCheckUpdates;
+                vm.IncludePrereleaseUpdates = currentPrefs.IncludePrereleaseUpdates;
+                vm.UpdateTimeoutSeconds = currentPrefs.UpdateTimeoutSeconds;
+                vm.Hotkeys.Clear();
+                foreach (HotkeySetting hs in currentPrefs.Hotkeys) vm.Hotkeys.Add(new HotkeySetting { Action = hs.Action, Gesture = hs.Gesture });
             }
             catch { }
             suppressUiEvents = true;
@@ -125,6 +143,7 @@ namespace OmniAudio
 
             System.Windows.Forms.ContextMenuStrip menu = new System.Windows.Forms.ContextMenuStrip();
             menu.Items.Add("Open OmniAudio", null, delegate { Dispatcher.Invoke(RestoreFromTray); });
+            menu.Items.Add("Toggle Mini-player", null, delegate { Dispatcher.Invoke(ToggleMiniPlayer); });
             trayStartStop.Click += async delegate { await Dispatcher.InvokeAsync(TogglePrimary); };
             trayPause.Click += delegate { Dispatcher.Invoke(delegate { if (vm.IsRunning) OnPauseClick(this, new RoutedEventArgs()); }); };
             trayMute.Click += delegate { Dispatcher.Invoke(delegate { vm.MasterMuted = !vm.MasterMuted; }); };
@@ -164,7 +183,59 @@ namespace OmniAudio
         private void OnSystemThemeChanged(object sender, UserPreferenceChangedEventArgs e)
         {
             if (vm.ThemePreference == ThemePreference.System)
-                Dispatcher.BeginInvoke(new Action(delegate { ThemeManager.Apply(Resources, vm.ThemePreference, this); }));
+                Dispatcher.BeginInvoke(new Action(delegate
+                {
+                    ThemeManager.Apply(Resources, vm.ThemePreference, this);
+                    miniPlayer?.ApplyTheme(vm.ThemePreference);
+                }));
+        }
+
+        private void ApplyHotkeys()
+        {
+            List<string> conflicts = hotkeys.Apply(vm.GlobalHotkeysEnabled, vm.Hotkeys);
+            vm.HotkeyConflictNote = conflicts.Count == 0 ? null : String.Join("; ", conflicts);
+        }
+
+        private async void OnGlobalHotkey(string action)
+        {
+            switch (action)
+            {
+                case "ToggleRouting": await TogglePrimary(); break;
+                case "ToggleMute": vm.MasterMuted = !vm.MasterMuted; break;
+                case "MasterUp": vm.MasterVolume += 5; break;
+                case "MasterDown": vm.MasterVolume -= 5; break;
+                case "TogglePause": if (vm.IsRunning) OnPauseClick(this, new RoutedEventArgs()); break;
+                case "OpenMain": RestoreFromTray(); break;
+                case "ToggleMiniPlayer": ToggleMiniPlayer(); break;
+            }
+        }
+
+        private void ToggleMiniPlayer()
+        {
+            if (miniPlayer != null) { miniPlayer.Close(); miniPlayer = null; UpdateTimerInterval(); return; }
+            miniPlayer = new MiniPlayerWindow(vm, vm.ThemePreference, currentPrefs.MiniPlayerAlwaysOnTop,
+                currentPrefs.MiniPlayerLeft, currentPrefs.MiniPlayerTop,
+                async delegate { await TogglePrimary(); },
+                delegate { if (vm.IsRunning) OnPauseClick(this, new RoutedEventArgs()); },
+                RestoreFromTray,
+                delegate(double left, double top, bool pin)
+                {
+                    currentPrefs.MiniPlayerLeft = left; currentPrefs.MiniPlayerTop = top; currentPrefs.MiniPlayerAlwaysOnTop = pin;
+                    SavePrefs();
+                });
+            miniPlayer.Closed += delegate { miniPlayer = null; UpdateTimerInterval(); };
+            miniPlayer.Show();
+            UpdateTimerInterval();
+        }
+
+        private void OnToggleMiniPlayerClick(object sender, RoutedEventArgs e) { ToggleMiniPlayer(); }
+        private void OnHotkeysToggleChanged(object sender, RoutedEventArgs e) { if (!suppressUiEvents) { ApplyHotkeys(); SavePrefs(); } }
+        private void OnApplyHotkeysClick(object sender, RoutedEventArgs e) { ApplyHotkeys(); SavePrefs(); }
+        private void OnResetHotkeysClick(object sender, RoutedEventArgs e)
+        {
+            vm.Hotkeys.Clear();
+            foreach (HotkeySetting hs in AppPreferences.DefaultHotkeys()) vm.Hotkeys.Add(hs);
+            ApplyHotkeys(); SavePrefs();
         }
 
         private void OnViewModelPropertyChanged(object sender, PropertyChangedEventArgs e)
@@ -189,7 +260,7 @@ namespace OmniAudio
         private void UpdateTimerInterval()
         {
             if (smoke) { timer.Interval = TimeSpan.FromMilliseconds(250); return; }
-            bool activeView = IsVisible && WindowState != WindowState.Minimized;
+            bool activeView = (IsVisible && WindowState != WindowState.Minimized) || miniPlayer != null;
             if (bridge != null) timer.Interval = TimeSpan.FromMilliseconds(activeView ? 500 : 2000);
             else timer.Interval = TimeSpan.FromMilliseconds(activeView ? 2000 : 5000);
         }
@@ -467,14 +538,81 @@ namespace OmniAudio
             {
                 vm.ThemePreference = pref;
                 ThemeManager.Apply(Resources, pref, this);
+                miniPlayer?.ApplyTheme(pref);
                 SavePrefs();
             }
         }
 
         private void OnPrefsChanged(object sender, RoutedEventArgs e) { if (!suppressUiEvents) SavePrefs(); }
+
+        private async void OnCheckUpdatesClick(object sender, RoutedEventArgs e) { SavePrefs(); await CheckForUpdatesAsync(); }
+
+        private async Task CheckForUpdatesAsync()
+        {
+            if (vm.IsCheckingUpdates) return;
+            vm.IsCheckingUpdates = true;
+            vm.UpdateStatus = "Checking GitHub Releases...";
+            try
+            {
+                UpdateCheckResult res = await UpdateChecker.CheckAsync(vm.InstalledVersion, vm.IncludePrereleaseUpdates, vm.UpdateTimeoutSeconds);
+                vm.LatestUpdateResult = res;
+                vm.AvailableVersion = String.IsNullOrEmpty(res.LatestVersion) ? "—" : res.LatestVersion;
+                vm.UpdateAvailable = res.UpdateAvailable;
+                vm.CanDownloadVerifiedInstaller = res.Succeeded && res.UpdateAvailable && !String.IsNullOrEmpty(res.InstallerUrl) && !String.IsNullOrEmpty(res.ChecksumsUrl);
+                vm.UpdateReleaseNotes = res.ReleaseNotes ?? "";
+                vm.UpdateReleaseUrl = String.IsNullOrEmpty(res.ReleaseUrl) ? UpdateChecker.ReleasesPageUrl : res.ReleaseUrl;
+                vm.UpdateStatus = res.Message;
+            }
+            finally { vm.IsCheckingUpdates = false; }
+        }
+
+        private async void OnDownloadUpdateClick(object sender, RoutedEventArgs e)
+        {
+            UpdateCheckResult res = vm.LatestUpdateResult;
+            if (res == null || !vm.CanDownloadVerifiedInstaller || vm.IsCheckingUpdates) return;
+            vm.IsCheckingUpdates = true;
+            vm.UpdateStatus = "Downloading and verifying SHA-256 checksum...";
+            try
+            {
+                string destDir = Path.Combine(Path.GetTempPath(), "OmniAudioUpdates");
+                string installerPath = await UpdateChecker.DownloadAndVerifyInstallerAsync(res, destDir, vm.UpdateTimeoutSeconds);
+                vm.UpdateStatus = "Verified SHA-256: " + installerPath;
+                if (MessageBox.Show(this,
+                    "Verified installer downloaded and SHA-256 matched:\n" + installerPath + "\n\nLaunch installer now? (Close OmniAudio before upgrading.)",
+                    "OmniAudio Update Verified", MessageBoxButton.YesNo, MessageBoxImage.Question) == MessageBoxResult.Yes)
+                {
+                    Process.Start(new ProcessStartInfo(installerPath) { UseShellExecute = true });
+                }
+            }
+            catch (Exception ex)
+            {
+                vm.UpdateStatus = "Download/verification failed: " + ex.Message;
+                MessageBox.Show(this, ex.Message, "Update verification failed", MessageBoxButton.OK, MessageBoxImage.Warning);
+            }
+            finally { vm.IsCheckingUpdates = false; }
+        }
+
+        private void OnOpenReleasePageClick(object sender, RoutedEventArgs e) { OpenHttpsUrl(vm.UpdateReleaseUrl); }
+        private void OnOpenWebsiteClick(object sender, RoutedEventArgs e) { OpenHttpsUrl("https://afrid995.github.io/OmniAudio/"); }
+        private void OnOpenRepoClick(object sender, RoutedEventArgs e) { OpenHttpsUrl("https://github.com/afrid995/OmniAudio"); }
+        private static void OpenHttpsUrl(string url)
+        {
+            if (Uri.TryCreate(url, UriKind.Absolute, out Uri uri) && uri.Scheme == Uri.UriSchemeHttps)
+                Process.Start(new ProcessStartInfo(uri.AbsoluteUri) { UseShellExecute = true });
+        }
         private void SavePrefs()
         {
-            try { PreferencesStore.Save(PreferencesStore.FilePath, new AppPreferences { Theme = vm.ThemePreference, MinimizeToTrayOnClose = vm.MinimizeToTrayOnClose }); }
+            try
+            {
+                currentPrefs.Theme = vm.ThemePreference;
+                currentPrefs.MinimizeToTrayOnClose = vm.MinimizeToTrayOnClose;
+                currentPrefs.GlobalHotkeysEnabled = vm.GlobalHotkeysEnabled;
+                currentPrefs.AutoCheckUpdates = vm.AutoCheckUpdates;
+                currentPrefs.IncludePrereleaseUpdates = vm.IncludePrereleaseUpdates;
+                currentPrefs.UpdateTimeoutSeconds = vm.UpdateTimeoutSeconds;
+                currentPrefs.Hotkeys = new List<HotkeySetting>(vm.Hotkeys);
+                PreferencesStore.Save(PreferencesStore.FilePath, currentPrefs);
+            }
             catch { }
         }
 
@@ -493,10 +631,20 @@ namespace OmniAudio
             SwitchTab(WorkspaceTab.Overview);
             Width = 780; Height = 560; UpdateLayout();
             SaveVisual(Path.Combine(dir, "v030-overview-min-780x560.png"));
+
+            ToggleMiniPlayer();
+            if (miniPlayer != null)
+            {
+                miniPlayer.ApplyTheme(ThemePreference.Dark);
+                SaveVisual(Path.Combine(dir, "v040-mini-dark.png"), miniPlayer);
+                miniPlayer.ApplyTheme(ThemePreference.Light);
+                SaveVisual(Path.Combine(dir, "v040-mini-light.png"), miniPlayer);
+                ToggleMiniPlayer();
+            }
         }
-        private void SaveVisual(string path)
+        private void SaveVisual(string path, Window target = null)
         {
-            FrameworkElement root = Content as FrameworkElement;
+            FrameworkElement root = (target ?? this).Content as FrameworkElement;
             if (root == null) return;
             root.UpdateLayout();
             int w = Math.Max(1, (int)Math.Round(root.ActualWidth * 1.25));
@@ -514,6 +662,8 @@ namespace OmniAudio
             e.Cancel = true;
             if (closing) return;
             closing = true; timer.Stop();
+            hotkeys.Dispose();
+            if (miniPlayer != null) { miniPlayer.Close(); miniPlayer = null; }
             SystemEvents.UserPreferenceChanged -= OnSystemThemeChanged;
             if (activateWait != null) { activateWait.Unregister(null); activateWait = null; }
             if (activateEvent != null) { activateEvent.Dispose(); activateEvent = null; }

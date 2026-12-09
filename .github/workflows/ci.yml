@@ -1,0 +1,88 @@
+name: CI
+
+on:
+  push:
+    branches: [main, 'feature/**']
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build, Offline Tests & Packaging (win-x64)
+    runs-on: windows-latest
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+      DOTNET_NOLOGO: "1"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10 SDK
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+
+      - name: Build and test .NET Framework 4.x probe fallback (offline)
+        shell: powershell
+        run: |
+          .\scripts\build.ps1
+          .\scripts\test.ps1
+
+      - name: Build .NET 10 CLI/engine and run CI-compatible offline tests
+        shell: powershell
+        run: |
+          dotnet build OmniAudio.csproj -c Release -o build\production --configfile NuGet.Config
+          .\build\production\OmniAudio.exe --self-test
+          # Hardware-dependent tests (--play, --route, --calibrate) are intentionally excluded on headless CI runners.
+
+      - name: Build Desktop WPF app and run offline self-test & smoke-test
+        shell: powershell
+        run: |
+          dotnet build app\OmniAudio.Desktop.csproj -c Release -o build\desktop --configfile NuGet.Config
+          $p1 = Start-Process -FilePath .\build\desktop\OmniAudio.Desktop.exe -ArgumentList '--self-test' -Wait -PassThru
+          if ($p1.ExitCode -ne 0) { throw "Desktop --self-test failed with $($p1.ExitCode)" }
+          $p2 = Start-Process -FilePath .\build\desktop\OmniAudio.Desktop.exe -ArgumentList '--smoke-test' -Wait -PassThru
+          if ($p2.ExitCode -ne 0) { throw "Desktop --smoke-test failed with $($p2.ExitCode)" }
+
+      - name: Package self-contained ZIP, Setup EXE, and SHA-256 checksums
+        shell: powershell
+        run: |
+          $version = ([xml](Get-Content app\OmniAudio.Desktop.csproj)).Project.PropertyGroup.Version.Trim()
+          dotnet publish app\OmniAudio.Desktop.csproj -c Release -r win-x64 --self-contained true -o dist\OmniAudio -p:NuGetAudit=false --configfile NuGet.Config
+          $compiler = 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+          $refs = @('/r:System.Windows.Forms.dll','/r:System.Drawing.dll','/r:System.IO.Compression.dll','/r:System.IO.Compression.FileSystem.dll')
+          & $compiler /nologo /target:winexe /platform:x64 /warnaserror+ /define:UNINSTALL /win32icon:assets\OmniAudio.ico /out:dist\OmniAudio\Uninstall.exe @refs installer\Setup.cs
+          if ($LASTEXITCODE -ne 0) { throw 'Uninstaller build failed' }
+          Copy-Item docs\USER_GUIDE.md,docs\KNOWN_LIMITATIONS.md,docs\DEPENDENCIES.md -Destination dist\OmniAudio
+          $zip = "dist\OmniAudio-$version-win-x64.zip"
+          $setup = "dist\OmniAudio-Setup-$version.exe"
+          Compress-Archive -Path dist\OmniAudio\* -DestinationPath $zip -Force
+          & $compiler /nologo /target:winexe /platform:x64 /warnaserror+ /win32icon:assets\OmniAudio.ico /out:$setup /resource:$zip,payload.zip @refs installer\Setup.cs
+          if ($LASTEXITCODE -ne 0) { throw 'Installer build failed' }
+          Get-FileHash $zip, $setup -Algorithm SHA256 | Format-List | Out-File dist\SHA256SUMS.txt
+
+      - name: Verify isolated installer and uninstaller
+        shell: powershell
+        run: |
+          $version = ([xml](Get-Content app\OmniAudio.Desktop.csproj)).Project.PropertyGroup.Version.Trim()
+          $tmp = Join-Path $env:TEMP ("OmniAudioCI_" + [guid]::NewGuid().ToString("N"))
+          $p1 = Start-Process -FilePath "dist\OmniAudio-Setup-$version.exe" -ArgumentList "--test-install `"$tmp`"" -Wait -PassThru
+          if ($p1.ExitCode -ne 0) { throw "test-install failed: $($p1.ExitCode)" }
+          $p2 = Start-Process -FilePath (Join-Path $tmp "Uninstall.exe") -ArgumentList "--test-uninstall `"$tmp`"" -Wait -PassThru
+          if ($p2.ExitCode -ne 0) { throw "test-uninstall failed: $($p2.ExitCode)" }
+          Start-Sleep -Milliseconds 500
+          if (Test-Path $tmp) { throw "Install directory remained after uninstall" }
+
+      - name: Upload packaged artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: OmniAudio-win-x64
+          path: |
+            dist/OmniAudio-*-win-x64.zip
+            dist/OmniAudio-Setup-*.exe
+            dist/SHA256SUMS.txt
+          retention-days: 14

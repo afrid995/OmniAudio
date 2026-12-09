@@ -70,10 +70,38 @@ namespace OmniAudio
         Dark = 2
     }
 
+    internal sealed class HotkeySetting
+    {
+        public string Action { get; set; }
+        public string Gesture { get; set; }
+    }
+
     internal sealed class AppPreferences
     {
         public ThemePreference Theme { get; set; } = ThemePreference.System;
         public bool MinimizeToTrayOnClose { get; set; }
+        public bool GlobalHotkeysEnabled { get; set; } = true;
+        public List<HotkeySetting> Hotkeys { get; set; } = DefaultHotkeys();
+        public bool MiniPlayerAlwaysOnTop { get; set; }
+        public double? MiniPlayerLeft { get; set; }
+        public double? MiniPlayerTop { get; set; }
+        public bool AutoCheckUpdates { get; set; }
+        public bool IncludePrereleaseUpdates { get; set; }
+        public int UpdateTimeoutSeconds { get; set; } = 8;
+
+        internal static List<HotkeySetting> DefaultHotkeys()
+        {
+            return new List<HotkeySetting>
+            {
+                new HotkeySetting { Action = "ToggleRouting", Gesture = "Ctrl+Alt+R" },
+                new HotkeySetting { Action = "ToggleMute", Gesture = "Ctrl+Alt+M" },
+                new HotkeySetting { Action = "MasterUp", Gesture = "Ctrl+Alt+Up" },
+                new HotkeySetting { Action = "MasterDown", Gesture = "Ctrl+Alt+Down" },
+                new HotkeySetting { Action = "TogglePause", Gesture = "Ctrl+Alt+P" },
+                new HotkeySetting { Action = "OpenMain", Gesture = "Ctrl+Alt+O" },
+                new HotkeySetting { Action = "ToggleMiniPlayer", Gesture = "Ctrl+Alt+I" }
+            };
+        }
     }
 
     internal static class PreferencesStore
@@ -86,12 +114,15 @@ namespace OmniAudio
             AppPreferences prefs = JsonSerializer.Deserialize<AppPreferences>(File.ReadAllText(path));
             if (prefs == null || !Enum.IsDefined(typeof(ThemePreference), prefs.Theme))
                 throw new InvalidDataException("Invalid settings");
+            if (prefs.Hotkeys == null || prefs.Hotkeys.Count == 0) prefs.Hotkeys = AppPreferences.DefaultHotkeys();
+            prefs.UpdateTimeoutSeconds = Math.Max(2, Math.Min(30, prefs.UpdateTimeoutSeconds));
             return prefs;
         }
         internal static void Save(string path, AppPreferences prefs)
         {
             if (prefs == null || !Enum.IsDefined(typeof(ThemePreference), prefs.Theme))
                 throw new InvalidDataException("Invalid settings");
+            if (prefs.Hotkeys == null || prefs.Hotkeys.Count > 32) throw new InvalidDataException("Invalid hotkeys");
             Directory.CreateDirectory(Path.GetDirectoryName(path));
             string temporary = path + ".tmp";
             File.WriteAllText(temporary, JsonSerializer.Serialize(prefs, new JsonSerializerOptions { WriteIndented = true }));

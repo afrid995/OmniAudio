@@ -96,6 +96,18 @@ namespace OmniAudio
         private string profileNameInput = "My outputs";
         private ThemePreference themePreference = ThemePreference.System;
         private bool minimizeToTrayOnClose;
+        private bool globalHotkeysEnabled = true;
+        private string hotkeyConflictNote;
+        private bool autoCheckUpdates;
+        private bool includePrereleaseUpdates;
+        private int updateTimeoutSeconds = 8;
+        private bool isCheckingUpdates;
+        private bool updateAvailable;
+        private bool canDownloadVerifiedInstaller;
+        private string availableVersion = "—";
+        private string updateStatus = "Not checked yet (offline-safe; check manually when needed).";
+        private string updateReleaseNotes = "";
+        private string updateReleaseUrl = UpdateChecker.ReleasesPageUrl;
         private OutputDeviceItem selectedAudioDevice;
 
         public ObservableCollection<ChoiceItem> SourceChoices { get; } = new ObservableCollection<ChoiceItem>();
@@ -103,6 +115,7 @@ namespace OmniAudio
         public ObservableCollection<OutputDeviceItem> ForwardableOutputs { get; } = new ObservableCollection<OutputDeviceItem>();
         public ObservableCollection<OutputDeviceItem> AllDevices { get; } = new ObservableCollection<OutputDeviceItem>();
         public ObservableCollection<ProfileDisplayItem> SavedProfiles { get; } = new ObservableCollection<ProfileDisplayItem>();
+        public ObservableCollection<HotkeySetting> Hotkeys { get; } = new ObservableCollection<HotkeySetting>(AppPreferences.DefaultHotkeys());
         internal readonly Dictionary<string, SavedOutput> SavedSettings = new Dictionary<string, SavedOutput>(StringComparer.OrdinalIgnoreCase);
 
         public WorkspaceTab ActiveTab { get => activeTab; set { if (activeTab != value) { activeTab = value; OnPropertyChanged(); } } }
@@ -151,6 +164,23 @@ namespace OmniAudio
         public string ProfileNameInput { get => profileNameInput; set { if (profileNameInput != value) { profileNameInput = value; OnPropertyChanged(); } } }
         public ThemePreference ThemePreference { get => themePreference; set { if (themePreference != value) { themePreference = value; OnPropertyChanged(); } } }
         public bool MinimizeToTrayOnClose { get => minimizeToTrayOnClose; set { if (minimizeToTrayOnClose != value) { minimizeToTrayOnClose = value; OnPropertyChanged(); } } }
+        public bool GlobalHotkeysEnabled { get => globalHotkeysEnabled; set { if (globalHotkeysEnabled != value) { globalHotkeysEnabled = value; OnPropertyChanged(); } } }
+        public string HotkeyConflictNote { get => hotkeyConflictNote; set { if (hotkeyConflictNote != value) { hotkeyConflictNote = value; OnPropertyChanged(); OnPropertyChanged(nameof(HasHotkeyConflicts)); } } }
+        public bool HasHotkeyConflicts => !String.IsNullOrEmpty(HotkeyConflictNote);
+        public string InstalledVersion => "0.5.0";
+        public bool AutoCheckUpdates { get => autoCheckUpdates; set { if (autoCheckUpdates != value) { autoCheckUpdates = value; OnPropertyChanged(); } } }
+        public bool IncludePrereleaseUpdates { get => includePrereleaseUpdates; set { if (includePrereleaseUpdates != value) { includePrereleaseUpdates = value; OnPropertyChanged(); } } }
+        public int UpdateTimeoutSeconds { get => updateTimeoutSeconds; set { int v = Math.Max(2, Math.Min(30, value)); if (updateTimeoutSeconds != v) { updateTimeoutSeconds = v; OnPropertyChanged(); } } }
+        public bool IsCheckingUpdates { get => isCheckingUpdates; set { if (isCheckingUpdates != value) { isCheckingUpdates = value; OnPropertyChanged(); OnPropertyChanged(nameof(CanCheckUpdates)); } } }
+        public bool CanCheckUpdates => !IsCheckingUpdates;
+        public bool UpdateAvailable { get => updateAvailable; set { if (updateAvailable != value) { updateAvailable = value; OnPropertyChanged(); } } }
+        public bool CanDownloadVerifiedInstaller { get => canDownloadVerifiedInstaller; set { if (canDownloadVerifiedInstaller != value) { canDownloadVerifiedInstaller = value; OnPropertyChanged(); } } }
+        public string AvailableVersion { get => availableVersion; set { if (availableVersion != value) { availableVersion = value; OnPropertyChanged(); } } }
+        public string UpdateStatus { get => updateStatus; set { if (updateStatus != value) { updateStatus = value; OnPropertyChanged(); } } }
+        public string UpdateReleaseNotes { get => updateReleaseNotes; set { if (updateReleaseNotes != value) { updateReleaseNotes = value; OnPropertyChanged(); OnPropertyChanged(nameof(HasUpdateNotes)); } } }
+        public bool HasUpdateNotes => !String.IsNullOrEmpty(UpdateReleaseNotes);
+        public string UpdateReleaseUrl { get => updateReleaseUrl; set { if (updateReleaseUrl != value) { updateReleaseUrl = value; OnPropertyChanged(); } } }
+        internal UpdateCheckResult LatestUpdateResult { get; set; }
         public OutputDeviceItem SelectedAudioDevice { get => selectedAudioDevice; set { if (selectedAudioDevice != value) { selectedAudioDevice = value; OnPropertyChanged(); } } }
         public bool HasSelectedOutputs
         {

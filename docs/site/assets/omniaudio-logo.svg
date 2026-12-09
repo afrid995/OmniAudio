@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="OmniAudio logo">
+  <rect x="16" y="16" width="224" height="224" rx="48" fill="#141619" stroke="#2F3540" stroke-width="6"/>
+  <!-- Source node (left) -->
+  <circle cx="72" cy="128" r="20" fill="#4F8BFF"/>
+  <!-- Routing split paths (one source -> two outputs) -->
+  <path d="M92 128 C126 128, 128 84, 166 84" fill="none" stroke="#4F8BFF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M92 128 C126 128, 128 172, 166 172" fill="none" stroke="#4F8BFF" stroke-width="14" stroke-linecap="round"/>
+  <!-- Output nodes (right) -->
+  <circle cx="182" cy="84" r="18" fill="#22C55E"/>
+  <circle cx="182" cy="172" r="18" fill="#F1F3F5"/>
+</svg>

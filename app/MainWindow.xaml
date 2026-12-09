@@ -65,8 +65,9 @@
                 </StackPanel>
 
                 <StackPanel DockPanel.Dock="Bottom">
+                    <Button Content="Mini-player" Style="{StaticResource ActionButton}" Click="OnToggleMiniPlayerClick" HorizontalAlignment="Stretch" Margin="0,0,0,6"/>
                     <Button Content="Minimize to tray" Style="{StaticResource ActionButton}" Click="OnToTrayClick" HorizontalAlignment="Stretch" Margin="0,0,0,8"/>
-                    <TextBlock Text="v0.3.0 • Local processing" FontSize="11" Foreground="{DynamicResource TextMuted}" HorizontalAlignment="Center"/>
+                    <TextBlock Text="v0.5.0 • Local processing" FontSize="11" Foreground="{DynamicResource TextMuted}" HorizontalAlignment="Center"/>
                 </StackPanel>
             </DockPanel>
         </Border>
@@ -442,12 +443,100 @@
                             </StackPanel>
                         </Border>
 
+                        <Border Style="{StaticResource SurfaceCard}" Margin="0,0,0,16">
+                            <StackPanel>
+                                <Grid Margin="0,0,0,10">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="Global keyboard shortcuts" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                                    <CheckBox Grid.Column="1" Content="Enable" IsChecked="{Binding GlobalHotkeysEnabled, Mode=TwoWay}" Checked="OnHotkeysToggleChanged" Unchecked="OnHotkeysToggleChanged" Style="{StaticResource SwitchCheckBox}"/>
+                                </Grid>
+                                <ItemsControl ItemsSource="{Binding Hotkeys}">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Grid Margin="0,0,0,6">
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="180"/>
+                                                    <ColumnDefinition Width="*"/>
+                                                </Grid.ColumnDefinitions>
+                                                <TextBlock Grid.Column="0" Text="{Binding Action}" FontSize="12" Foreground="{DynamicResource TextSecondary}" VerticalAlignment="Center"/>
+                                                <TextBox Grid.Column="1" Text="{Binding Gesture, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" FontFamily="Consolas" FontSize="12" Padding="8,4"/>
+                                            </Grid>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                                <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                                    <Button Content="Apply shortcuts" Style="{StaticResource PrimaryButton}" Padding="12,5" FontSize="12" Click="OnApplyHotkeysClick" Margin="0,0,8,0"/>
+                                    <Button Content="Reset defaults" Style="{StaticResource ActionButton}" Padding="12,5" FontSize="12" Click="OnResetHotkeysClick"/>
+                                </StackPanel>
+                                <TextBlock Text="{Binding HotkeyConflictNote}" FontSize="12" Foreground="{DynamicResource StatusError}" TextWrapping="Wrap" Margin="0,8,0,0">
+                                    <TextBlock.Style>
+                                        <Style TargetType="TextBlock">
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding HasHotkeyConflicts}" Value="False">
+                                                    <Setter Property="Visibility" Value="Collapsed"/>
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </TextBlock.Style>
+                                </TextBlock>
+                            </StackPanel>
+                        </Border>
+
+                        <Border Style="{StaticResource SurfaceCard}" Margin="0,0,0,16">
+                            <StackPanel>
+                                <Grid Margin="0,0,0,10">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="Updates (GitHub Releases)" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                                    <TextBlock Grid.Column="1" FontSize="12" Foreground="{DynamicResource TextSecondary}" VerticalAlignment="Center">
+                                        <Run Text="Installed: "/>
+                                        <Run Text="{Binding InstalledVersion, Mode=OneWay}" FontFamily="Consolas"/>
+                                        <Run Text="  •  Available: "/>
+                                        <Run Text="{Binding AvailableVersion, Mode=OneWay}" FontFamily="Consolas"/>
+                                    </TextBlock>
+                                </Grid>
+                                <CheckBox Content="Check automatically on startup (off by default)" IsChecked="{Binding AutoCheckUpdates, Mode=TwoWay}" Checked="OnPrefsChanged" Unchecked="OnPrefsChanged" Style="{StaticResource SwitchCheckBox}" Margin="0,0,0,8"/>
+                                <CheckBox Content="Include pre-release validation builds" IsChecked="{Binding IncludePrereleaseUpdates, Mode=TwoWay}" Checked="OnPrefsChanged" Unchecked="OnPrefsChanged" Style="{StaticResource SwitchCheckBox}" Margin="0,0,0,10"/>
+                                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                                    <TextBlock Text="Network timeout (s)" Width="140" VerticalAlignment="Center" FontSize="12" Foreground="{DynamicResource TextSecondary}"/>
+                                    <TextBox Text="{Binding UpdateTimeoutSeconds, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Width="64" FontFamily="Consolas" FontSize="12" Padding="6,4" LostFocus="OnPrefsChanged"/>
+                                </StackPanel>
+                                <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                                    <Button Content="Check for updates" Style="{StaticResource PrimaryButton}" Padding="12,5" FontSize="12" Click="OnCheckUpdatesClick" IsEnabled="{Binding CanCheckUpdates}" Margin="0,0,8,0"/>
+                                    <Button Content="Download &amp; verify" Style="{StaticResource ActionButton}" Padding="12,5" FontSize="12" Click="OnDownloadUpdateClick" IsEnabled="{Binding CanDownloadVerifiedInstaller}" Margin="0,0,8,0"/>
+                                    <Button Content="Release page" Style="{StaticResource ActionButton}" Padding="12,5" FontSize="12" Click="OnOpenReleasePageClick"/>
+                                </StackPanel>
+                                <TextBlock Text="{Binding UpdateStatus}" FontSize="12" Foreground="{DynamicResource TextSecondary}" TextWrapping="Wrap"/>
+                                <TextBox Text="{Binding UpdateReleaseNotes, Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+                                         MaxHeight="120" Margin="0,8,0,0" FontSize="11" Background="{DynamicResource BgSubtle}" BorderThickness="0" Padding="8">
+                                    <TextBox.Style>
+                                        <Style TargetType="TextBox">
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding HasUpdateNotes}" Value="False">
+                                                    <Setter Property="Visibility" Value="Collapsed"/>
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </TextBox.Style>
+                                </TextBox>
+                            </StackPanel>
+                        </Border>
+
                         <Border Style="{StaticResource SurfaceCard}">
                             <StackPanel>
                                 <TextBlock Text="About OmniAudio" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,6"/>
-                                <TextBlock Text="Version 0.3.0 (win-x64, .NET 10 LTS, user-mode MMDevice/WASAPI)" FontSize="13"/>
-                                <TextBlock Text="Driverless system-wide audio forwarding with isolated worker IPC, per-output volume/mute/delay/EQ, and optional chirp calibration. Unsigned validation build."
-                                           FontSize="12" Foreground="{DynamicResource TextSecondary}" TextWrapping="Wrap" Margin="0,6,0,0"/>
+                                <TextBlock Text="Version 0.5.0 (win-x64, .NET 10 LTS, user-mode MMDevice/WASAPI)" FontSize="13"/>
+                                <TextBlock Text="Driverless system-wide audio forwarding with isolated worker IPC, global hotkeys, compact mini-player, per-output volume/mute/delay/EQ, optional chirp calibration, and SHA-256 verified update checks. Unsigned validation build."
+                                           FontSize="12" Foreground="{DynamicResource TextSecondary}" TextWrapping="Wrap" Margin="0,6,0,8"/>
+                                <StackPanel Orientation="Horizontal">
+                                    <Button Content="Project website" Style="{StaticResource ActionButton}" Padding="10,4" FontSize="12" Click="OnOpenWebsiteClick" Margin="0,0,8,0"/>
+                                    <Button Content="GitHub repository" Style="{StaticResource ActionButton}" Padding="10,4" FontSize="12" Click="OnOpenRepoClick"/>
+                                </StackPanel>
                             </StackPanel>
                         </Border>
                     </StackPanel>
