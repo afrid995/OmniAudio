@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.5.1 — Maintenance Patch (2026-12-10, Unsigned Validation Build)
+- **Checksum Parser & Standard `SHA256SUMS.txt` Compatibility:** Included the `UpdateChecker` `Format-List` (`Algorithm / Hash / Path`) parsing fix in packaged binaries and standardized `SHA256SUMS.txt` output to `<sha256>  <filename>` ASCII format so both `v0.5.0` and `v0.5.1` clients verify updates cleanly.
+
 ## v0.5.0 — Distribution & Community (2026-12-09, Unsigned Validation Build)
 - **GitHub Actions CI/CD (`.github/workflows/`):** Automated `windows-latest` CI workflow (`ci.yml`) running offline `.NET Framework 4.x` + `.NET 10` + WPF `--self-test`/`--smoke-test`, packaging verification, isolated `--test-install`/`--test-uninstall`, and `SHA256SUMS.txt` artifact upload; tag-triggered pre-release workflow (`release.yml`); and manual `workflow_dispatch` GitHub Pages workflow (`pages.yml`).
 - **SHA-256 Verified Update Checker (`app/UpdateChecker.cs`):** Integrated into **Settings** with installed/available versions, manual check button, opt-in startup checking (disabled by default), stable/pre-release filtering, SemVer 2.0.0 comparison, configurable timeout, offline-safe fallback, and `SHA256SUMS.txt` verification before prompting to launch Setup.

@@ -15,8 +15,8 @@ try {
     Copy-Item docs\USER_GUIDE.md,docs\KNOWN_LIMITATIONS.md,docs\DEPENDENCIES.md -Destination dist\OmniAudio
     Copy-Item .tools\dotnet\LICENSE.txt -Destination dist\OmniAudio\DOTNET-LICENSE.txt
     Copy-Item .tools\dotnet\ThirdPartyNotices.txt -Destination dist\OmniAudio\DOTNET-THIRD-PARTY-NOTICES.txt
-    Compress-Archive -Path dist\OmniAudio\* -DestinationPath dist\OmniAudio-0.5.0-win-x64.zip -Force
-    & $compiler /nologo /target:winexe /platform:x64 /warnaserror+ /win32icon:assets\OmniAudio.ico /out:dist\OmniAudio-Setup-0.5.0.exe /resource:dist\OmniAudio-0.5.0-win-x64.zip,payload.zip @references installer\Setup.cs
+    Compress-Archive -Path dist\OmniAudio\* -DestinationPath dist\OmniAudio-0.5.1-win-x64.zip -Force
+    & $compiler /nologo /target:winexe /platform:x64 /warnaserror+ /win32icon:assets\OmniAudio.ico /out:dist\OmniAudio-Setup-0.5.1.exe /resource:dist\OmniAudio-0.5.1-win-x64.zip,payload.zip @references installer\Setup.cs
     if ($LASTEXITCODE -ne 0) { throw 'Installer build failed' }
-    Get-FileHash dist\OmniAudio-0.5.0-win-x64.zip,dist\OmniAudio-Setup-0.5.0.exe -Algorithm SHA256 | Format-List | Out-File dist\SHA256SUMS.txt
+    Get-FileHash dist\OmniAudio-0.5.1-win-x64.zip,dist\OmniAudio-Setup-0.5.1.exe -Algorithm SHA256 | ForEach-Object { "{0}  {1}" -f $_.Hash.ToLowerInvariant(), ([IO.Path]::GetFileName($_.Path)) } | Set-Content -Path dist\SHA256SUMS.txt -Encoding Ascii
 } finally { Pop-Location }

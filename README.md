@@ -11,7 +11,7 @@ OmniAudio routes live Windows system audio (or a single selected application's p
 - **Website (GitHub Pages source):** `docs/site/` (target URL: `https://afrid995.github.io/OmniAudio/`)
 - **Repository:** `https://github.com/afrid995/OmniAudio`
 
-## Current Capabilities (v0.5.0 Validation Build)
+## Current Capabilities (v0.5.1 Validation Build)
 
 - **Native WPF Desktop Application (`OmniAudio.Desktop.exe`):** Software-rendered WPF UI on `.NET 10` (`net10.0-windows`) with six dedicated workspaces (**Overview**, **Devices**, **Audio**, **Profiles**, **Diagnostics**, **Settings**), local keyboard shortcuts (`Ctrl+1`..`Ctrl+6`, `Ctrl+R`, `Ctrl+P`, `Ctrl+M`), `System`/`Light`/`Dark` themes, and a process-isolated audio worker (`--engine` over same-user `NamedPipeServerStream`).
 - **Global Keyboard Shortcuts:** Native Windows `RegisterHotKey` (`MOD_NOREPEAT`) shortcuts active even when minimized, hidden in the system tray, or unfocused (`Ctrl+Alt+R` Start/Stop, `Ctrl+Alt+M` Mute/Unmute, `Ctrl+Alt+Up`/`Down` ±5% master, `Ctrl+Alt+P` Pause/Resume, `Ctrl+Alt+O` Open main, `Ctrl+Alt+I` Toggle mini-player), customizable and toggleable in **Settings** with conflict reporting and JSON persistence.
@@ -60,7 +60,7 @@ Or run CLI diagnostics (`build\production\OmniAudio.exe` with `DOTNET_ROOT` set 
 
 ## Installation & Usage
 
-1. **Per-User Installer (Recommended):** Download `OmniAudio-Setup-0.5.0.exe` (unsigned validation build) and run it to install for your Windows account under `%LocalAppData%\Programs\OmniAudio`, or extract the portable `OmniAudio-0.5.0-win-x64.zip` and run `OmniAudio.Desktop.exe`. Both bundles are self-contained (`win-x64`) and require no `.NET` SDK or virtual driver. Verify downloads against `SHA256SUMS.txt`.
+1. **Per-User Installer (Recommended):** Download `OmniAudio-Setup-0.5.1.exe` (unsigned validation build) and run it to install for your Windows account under `%LocalAppData%\Programs\OmniAudio`, or extract the portable `OmniAudio-0.5.1-win-x64.zip` and run `OmniAudio.Desktop.exe`. Both bundles are self-contained (`win-x64`) and require no `.NET` SDK or virtual driver. Verify downloads against `SHA256SUMS.txt`.
 2. **Routing Audio:** Play normal audio on your capture source (or select a running windowed application under **Application**), check **Route** on one or more output devices, and click **Start routing**. Adjust **Master %**, per-output **Volume %**, **Mute**, **Delay ms** (`0–2000 ms`), **Selected EQ (dB)** (`Bass / Mid / Treble ±12 dB`), or **Calibrate delay** (when idle).
 
 ## Known Limitations (Unsigned Validation Build — Not Production-Certified)

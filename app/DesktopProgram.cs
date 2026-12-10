@@ -194,6 +194,9 @@ namespace OmniAudio
                 string mockSums = "Algorithm : SHA256\r\nHash      : ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789\r\nPath      : D:\\OmniAudio\\dist\\OmniAudio-Setup-0.5.1.exe\r\n";
                 if (UpdateChecker.ParseSha256Sums(mockSums, "OmniAudio-Setup-0.5.1.exe") != "ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789")
                     throw new Exception("SHA256SUMS Format-List parsing failed");
+                string stdSums = "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef  OmniAudio-Setup-0.5.1.exe\n";
+                if (UpdateChecker.ParseSha256Sums(stdSums, "OmniAudio-Setup-0.5.1.exe") != "0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF")
+                    throw new Exception("SHA256SUMS standard format parsing failed");
 
                 File.WriteAllText(Path.Combine(AppContext.BaseDirectory, "desktop-tests.txt"), "PASS: core regressions; profile roundtrip; preferences roundtrip; hotkey validation; mini-player sync/clamping; update-checker SemVer/filtering/SHA256; UI ViewModel checks. UTC=" + DateTime.UtcNow.ToString("O"));
                 return code;

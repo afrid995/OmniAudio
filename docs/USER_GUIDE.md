@@ -1,4 +1,4 @@
-# OmniAudio 0.5.0 — Windows user guide
+# OmniAudio 0.5.1 — Windows user guide
 
 This unsigned validation build processes audio locally. No account, network service,
 driver, microphone recording or default-device changes are needed (the optional
@@ -7,8 +7,8 @@ KNOWN_LIMITATIONS.md before relying on it for uninterrupted playback.
 
 ## Install and launch
 
-Use `OmniAudio-Setup-0.5.0.exe` to install for your Windows account, or extract the
-portable ZIP (`OmniAudio-0.5.0-win-x64.zip`) and open `OmniAudio.Desktop.exe`. The package
+Use `OmniAudio-Setup-0.5.1.exe` to install for your Windows account, or extract the
+portable ZIP (`OmniAudio-0.5.1-win-x64.zip`) and open `OmniAudio.Desktop.exe`. The package
 includes the .NET runtime; no SDK is needed. Setup uses `LocalAppData\Programs\OmniAudio`,
 adds a Start menu entry and a per-user uninstall entry. It refuses to overwrite an existing
 installation. Close OmniAudio and uninstall the old version before installing another build.

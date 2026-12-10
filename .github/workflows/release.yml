@@ -56,7 +56,7 @@ jobs:
           Compress-Archive -Path dist\OmniAudio\* -DestinationPath $zip -Force
           & $compiler /nologo /target:winexe /platform:x64 /warnaserror+ /win32icon:assets\OmniAudio.ico /out:$setup /resource:$zip,payload.zip @refs installer\Setup.cs
           if ($LASTEXITCODE -ne 0) { throw 'Installer build failed' }
-          Get-FileHash $zip, $setup -Algorithm SHA256 | Format-List | Out-File dist\SHA256SUMS.txt
+          Get-FileHash $zip, $setup -Algorithm SHA256 | ForEach-Object { "{0}  {1}" -f $_.Hash.ToLowerInvariant(), ([IO.Path]::GetFileName($_.Path)) } | Set-Content -Path dist\SHA256SUMS.txt -Encoding Ascii
 
       - name: Publish GitHub Pre-Release (Unsigned Validation Build)
         uses: softprops/action-gh-release@v2

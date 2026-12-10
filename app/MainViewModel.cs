@@ -167,7 +167,7 @@ namespace OmniAudio
         public bool GlobalHotkeysEnabled { get => globalHotkeysEnabled; set { if (globalHotkeysEnabled != value) { globalHotkeysEnabled = value; OnPropertyChanged(); } } }
         public string HotkeyConflictNote { get => hotkeyConflictNote; set { if (hotkeyConflictNote != value) { hotkeyConflictNote = value; OnPropertyChanged(); OnPropertyChanged(nameof(HasHotkeyConflicts)); } } }
         public bool HasHotkeyConflicts => !String.IsNullOrEmpty(HotkeyConflictNote);
-        public string InstalledVersion => "0.5.0";
+        public string InstalledVersion => "0.5.1";
         public bool AutoCheckUpdates { get => autoCheckUpdates; set { if (autoCheckUpdates != value) { autoCheckUpdates = value; OnPropertyChanged(); } } }
         public bool IncludePrereleaseUpdates { get => includePrereleaseUpdates; set { if (includePrereleaseUpdates != value) { includePrereleaseUpdates = value; OnPropertyChanged(); } } }
         public int UpdateTimeoutSeconds { get => updateTimeoutSeconds; set { int v = Math.Max(2, Math.Min(30, value)); if (updateTimeoutSeconds != v) { updateTimeoutSeconds = v; OnPropertyChanged(); } } }

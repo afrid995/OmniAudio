@@ -1,6 +1,6 @@
 # OmniAudio project status
 
-Updated 9 December 2026. v0.5.0 Distribution & Community implemented on `feature/v0.5.0-distribution-community` (branched from `feature/v0.4.0-convenience-stability`; `v0.3.0` remains the latest published GitHub pre-release on `main`).
+Updated 10 December 2026. Windows `v0.5.1` maintenance patch prepared on `main` (preserving `v0.2.0`, `v0.3.0`, and `v0.5.0` releases; `v0.4.0` was an unpublished development milestone carried forward into `v0.5.0`).
 
 ## Completed
 - Phase 0/0.1 native audio probe and physical feasibility evidence.
